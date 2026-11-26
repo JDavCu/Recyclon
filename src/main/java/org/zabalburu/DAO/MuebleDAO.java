@@ -1,4 +1,4 @@
-package DAO;
+package org.zabalburu.DAO;
 
 public interface MuebleDAO{
 
