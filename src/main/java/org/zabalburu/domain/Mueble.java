@@ -1,4 +1,4 @@
-package org.zabalburu.domine;
+package org.zabalburu.domain;
 import java.util.Date;
 
 public class Mueble {

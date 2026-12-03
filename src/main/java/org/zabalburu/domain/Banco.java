@@ -1,5 +1,5 @@
-package org.zabalburu.domine;
-import org.zabalburu.domine.Clientes;
+package org.zabalburu.domain;
+import org.zabalburu.domain.Clientes;
 
 
 

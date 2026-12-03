@@ -1,9 +1,8 @@
 package org.zabalburu.ui;
 
+import org.zabalburu.domain.Clientes;
 import org.zabalburu.ichueca.terminalUtils.utils.TerminalANSI;
 import org.zabalburu.ichueca.terminalUtils.utils.VisorImagenes;
-
-import org.zabalburu.domine.Clientes;
 
 public class PantallaNuevoCliente {
 

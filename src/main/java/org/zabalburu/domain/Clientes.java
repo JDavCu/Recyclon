@@ -1,4 +1,4 @@
-package org.zabalburu.domine;
+package org.zabalburu.domain;
 
 
 

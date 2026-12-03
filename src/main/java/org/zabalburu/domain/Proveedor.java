@@ -1,4 +1,4 @@
-package org.zabalburu.domine;
+package org.zabalburu.domain;
 
 public class Proveedor {
 	
@@ -46,6 +46,14 @@ public class Proveedor {
 		+ ", correo=" + correo 
 		+ ", cdIdentificador=" + cdIdentificador 
 		+ ", telefono=" + telefono + "]";
+	}
+    public static void add(Proveedor proveedor) {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'add'");
+    }
+	public static void remove(Proveedor proveedor) {
+		// TODO Auto-generated method stub
+		throw new UnsupportedOperationException("Unimplemented method 'remove'");
 	}
 	
 

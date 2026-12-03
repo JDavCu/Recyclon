@@ -1,8 +1,8 @@
 package org.zabalburu.app;
-import org.zabalburu.domine.Banco;
 import java.util.Scanner;
 
-import org.zabalburu.domine.Clientes;
+import org.zabalburu.domain.Banco;
+import org.zabalburu.domain.Clientes;
 
 public class Main {
     public static void main(String[] args) {
