@@ -1,9 +1,9 @@
-package org.zabalburu.DAOMemoria;
+package org.zabalburu.DAO;
 
 import java.util.ArrayList;
 import java.util.List;
 
-import org.zabalburu.domine.Mueble;
+import org.zabalburu.domain.Mueble;
 
 public class MuebleDAOMemoria implements org.zabalburu.DAO.MuebleDAO {
     private final List<Mueble> muebles = new ArrayList<>();
