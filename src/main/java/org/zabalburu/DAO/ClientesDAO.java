@@ -2,7 +2,7 @@ package org.zabalburu.DAO;
 
 import java.util.List;
 
-import org.zabalburu.domine.Clientes;
+import org.zabalburu.domain.Clientes;
 
 public interface ClientesDAO {
     void anadirCliente(Clientes cliente);

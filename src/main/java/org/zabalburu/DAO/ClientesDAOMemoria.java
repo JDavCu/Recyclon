@@ -3,7 +3,7 @@ package org.zabalburu.DAO;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.zabalburu.domine.Clientes;
+import org.zabalburu.domain.Clientes;
 
 public class ClientesDAOMemoria implements ClientesDAO {
     private List<Clientes> clientes = new ArrayList<>();

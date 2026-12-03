@@ -1,7 +1,5 @@
 package org.zabalburu.domain;
 
-
-
 public class Clientes {
     private int IdCliente;
     private String nombre;
