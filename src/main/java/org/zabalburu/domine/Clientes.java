@@ -3,7 +3,7 @@ package org.zabalburu.domine;
 
 
 public class Clientes {
-    private static int Identificador;
+    private int IdCliente;
     private String nombre;
     private String apellidos;
     private String dni_Nie;
@@ -12,16 +12,21 @@ public class Clientes {
     private int telefono;
     private String numeroDeCuenta;
 
-    public Clientes(String nombre, String apellidos, String dni_Nie, String correo, int telefono,
+    public Clientes(int IdCliente, String nombre, String apellidos, String dni_Nie, String correo, int telefono,
             String numeroDeCuenta) {
 
+        this.IdCliente = IdCliente;
         this.apellidos = apellidos;
         this.nombre = nombre;
         this.dni_Nie = dni_Nie;
         this.correo = correo;
         this.telefono = telefono;
         this.numeroDeCuenta = numeroDeCuenta;
-        Identificador++;
+        this.IdCliente = 0; // Initialize the ID
+    }
+
+    public void setIdCliente(int IdCliente) {
+        this.IdCliente = IdCliente;
     }
 
     public void setNombre(String nombre) {
@@ -50,6 +55,10 @@ public class Clientes {
 
     public void setNumeroDeCuenta(String numeroDeCuenta) {
         this.numeroDeCuenta = numeroDeCuenta;
+    }
+
+    public int getIDcliente() {
+        return IdCliente;
     }
 
     public String getNombre() {
