@@ -5,7 +5,7 @@ import java.util.List;
 
 import org.zabalburu.domain.Mueble;
 
-public class MuebleDAOMemoria implements org.zabalburu.DAO.MuebleDAO {
+public class MuebleDAOMemoria implements MuebleDAO {
     private final List<Mueble> muebles = new ArrayList<>();
 
     @Override 
