@@ -2,263 +2,317 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="es">
 
+
 <head>
-    <title> Recyclon/Responsabilidades </title>
+    <title>Recyclon/Responsabilidades </title>
     <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <style>
+        select.pequeño {
+            width: 140px;
+            /* Reduce el ancho */
+            height: 30px;
+            /* Reduce la altura */
+            padding: 2px 10px;
+            /* Menos espacio interior */
+            font-size: 13px;
+            /* Texto más compacto */
+            border: 0cap
+        }
+
+        table.pequeño {
+            width: 100%;
+            height: 20px;
+            padding: 2px 2px;
+        }
+
+        a.sc {
+
+            color: black;
+        }
+    </style>
 </head>
 
 <body>
-    <table border="0" width="100%;" id="Inicio">
-        <tr>
-            <td align="right">
-                <a href="../Plan De Prevencion Estructurado 2.html" title="volver">
-                    <img src="../Imagenes/Flecha simple volver.png" height="40" />
-                </a>
-            </td>
+    <form action="">
 
-            <td align="left">
-                <a href="../Plan De Prevencion Estructurado.html" title="volver">
-                    
-                        
-                            <a href="../Plan De Prevencion Estructurado 2.html">
-                                Volver
-                            </a>
-                </a>
-            </td>
-        </tr>
+        <!-- Empezamos creando una tabla, ya que queremos colocar las cosas en el centro y de momento pensamos que es lo más conveniente, tanto por estética como por dificultad.-->
+        <table border="1" class="pequeño" cellspacing="0">
+            <tr>
+                <td style="width: 2%;">
+                    <img src="../Imagenes/emoji-marca-reciclaje.png" height="20">
+                </td>
+                <td style="width: 54%;">
+                    <strong>
+                        <big>
+                            Recyclon
+                        </big>
+                    </strong>
+                </td>
+                <td align="center" style="width: 8.75%;">
+                    <a href="../Plan De Prevencion Estructurado 2.html" class="sc">
+                        Inicio
+                    </a>
+                </td>
 
-        <tr>
-            <td align="center" valign="middle" style="width: 0.001%;">
-            </td>
+                <td align="left" style="width: 12%;">
+                    <select onchange="if (this.value) window.location.href = this.value;" class="pequeño">
+                        <option value="Apartados">Apartados</option>
+                        <option value="Objetivos2.html">Objetivos</option>
+                        <option value="Alcance 2.html">Alcance</option>
+                        <option value="Identificación de Riesgos 2.html">Identificación de Riesgos</option>
+                        <option value="Evaluación y Clasificación de Riesgos 2.html">Evaluación y
+                            Clasificacion de Riesgos</option>
+                        <option value="Medidas de Prevención 2.html">Medidas de Prevención</option>
+                        <option value="Gestión de Incidentes 2.html">Gestión de Incidentes</option>
+                        <option value="Responsabilidades2.html">Responsabilidades</option>
+                        <option value="Formación y Comunicación.html">Formación y Comunicación</option>
 
-            <td align="center"  valign="middle" style="width: 5%;">
-                <img src="../Imagenes/Responsabilidad2.png" height="80"/>
+                    </select>
+                </td>
+                <td align="center" style="width: 8.75%;">
+                    Riesgos
+                </td>
+            </tr>
+        </table>
+        <table>
+            <tr>
+                <td align="center" valign="middle" style="width: 0.001%;">
+                </td>
+
+                <td align="center" valign="middle" style="width: 5%;">
+                    <img src="../Imagenes/Responsabilidad2.png" height="80" />
                     <br />
                     PLAN DE PREVENCIÓN · RECYCLON
-                
-                <strong>
-                    <h1>
-                        <big>
-                            <a id="RESPONSABILIDAD">
-                                Responsabilidad
-                            </a>
-                        </big>
-                    </h1>
-                </strong>
-            </td>
-        </tr>
 
-        <tr>
-            <td colspan="3" align="center">
-                El cumplimiento de este plan depende de todas las personas de Recyclon, no solo de la dirección. 
-            <br />
-                Por eso se establecen las siguientes responsabilidades, para que cada persona sepa qué se espera de ella y a
-                quién acudir cuando surja un problema.
-            </td>
-        </tr>
-    </table>
-
-    <!-- Para tener un "salto de línea" hemos colocado dos párrafos con un "<br />"-->
-    <p>
-        <br />
-    </p>
-
-    <p>
-        <br />
-    </p>
-
-    <table align="center" valign="middle" border="0" width="70%">
-        <tr align="center">
-            <td style="width: 50%;">
-                <a href="#REPARTO" title="Dirigete a ver los repartos de las responsabilidades">
-                    <img src="../Imagenes/reparto de responsabilidades.png" height="70"/>
-                </a>
-                        
-                <br />
-                        
-                <a href="#REPARTO" title="Dirigete a ver los repartos de las responsabilidades">
                     <strong>
-                        <big>
-                             Reparto de responsabilidades
-                        </big>
+                        <h1>
+                            <big>
+                                <a id="RESPONSABILIDAD">
+                                    Responsabilidad
+                                </a>
+                            </big>
+                        </h1>
                     </strong>
-                </a>
-            </td>
+                </td>
+            </tr>
 
-            <td align="center">
-                <a href="#RESUMEN" title="Dirigete a ver el resumen por el tipo de puesto.">
-                    <img src="../Imagenes/puesto de trabajo.png" height="70" />
-                </a>
+            <tr>
+                <td colspan="3" align="center">
+                    El cumplimiento de este plan depende de todas las personas de Recyclon, no solo de la dirección.
+                    <br />
+                    Por eso se establecen las siguientes responsabilidades, para que cada persona sepa qué se espera de
+                    ella y a
+                    quién acudir cuando surja un problema.
+                </td>
+            </tr>
+        </table>
 
+        <!-- Para tener un "salto de línea" hemos colocado dos párrafos con un "<br />"-->
+        <p>
+            <br />
+        </p>
+
+        <p>
+            <br />
+        </p>
+
+        <table align="center" valign="middle" border="0" width="70%">
+            <tr align="center">
+                <td style="width: 50%;">
+                    <a href="#REPARTO" title="Dirigete a ver los repartos de las responsabilidades">
+                        <img src="../Imagenes/reparto de responsabilidades.png" height="70" />
+                    </a>
+
+                    <br />
+
+                    <a href="#REPARTO" title="Dirigete a ver los repartos de las responsabilidades">
+                        <strong>
+                            <big>
+                                Reparto de responsabilidades
+                            </big>
+                        </strong>
+                    </a>
+                </td>
+
+                <td align="center">
+                    <a href="#RESUMEN" title="Dirigete a ver el resumen por el tipo de puesto.">
+                        <img src="../Imagenes/puesto de trabajo.png" height="70" />
+                    </a>
+
+                    <br />
+
+                    <a href="#RESUMEN" title="Dirigete a ver el resumen por el tipo de puesto.">
+                        <strong>
+                            <big>
+                                Resumen por puesto de trabajo.
+                            </big>
+                        </strong>
+                    </a>
+                </td>
+            </tr>
+        </table>
+
+        <!-- Para tener un "salto de línea" hemos colocado dos párrafos con un "<br />"-->
+        <p>
+            <br />
+        </p>
+
+        <p>
+            <br />
+        </p>
+
+        <h3>
+            <strong><a id="REPARTO">Reparto de responsabilidades.</a></strong>
+        </h3>
+
+        <p>
+            <br />
+        </p>
+
+        <ul>
+            <li>
+                <strong>Responsable de equipos e información:</strong> Supervisar el mantenimiento de los equipos
+                informáticos, las actualizaciones, las copias de seguridad y la gestión de incidencias informáticas.
+            </li>
+            <p>
                 <br />
+            </p>
+            <li>
+                <strong>Responsable de prevención:</strong> Promover el cumplimiento de las medidas de seguridad
+                laboral,
+                detectar los posibles riesgos y comunicar las situaciones peligrosas.
+            </li>
+            <p>
+                <br />
+            </p>
 
-                <a href="#RESUMEN" title="Dirigete a ver el resumen por el tipo de puesto.">
-                    <strong>
-                        <big>
-                            Resumen por puesto de trabajo.
-                        </big>
-                    </strong>
-                </a>
-            </td>
-        </tr>
-    </table>
 
-    <!-- Para tener un "salto de línea" hemos colocado dos párrafos con un "<br />"-->
-    <p>
-        <br />
-    </p>
+            <li>
+                <strong>Personal de la empresa:</strong> Cumplir las normas de seguridad, utilizar correctamente los
+                equipos
+                y comunicar cualquier riesgo o incidente.
+            </li>
+        </ul>
 
-    <p>
-        <br />
-    </p>
-    
-    <h3>
-        <strong><a id="REPARTO">Reparto de responsabilidades.</a></strong>
-    </h3>
-
-    <p>
-        <br />
-    </p>
-
-    <ul>
-        <li>
-            <strong>Responsable de equipos e información:</strong> Supervisar el mantenimiento de los equipos
-            informáticos, las actualizaciones, las copias de seguridad y la gestión de incidencias informáticas.
-        </li>
-    <p> 
-        <br />
-    </p>    
-        <li>
-            <strong>Responsable de prevención:</strong> Promover el cumplimiento de las medidas de seguridad laboral,
-            detectar los posibles riesgos y comunicar las situaciones peligrosas.
-        </li>
-    <p>
-        <br />   
-    </p>
-        
-
-        <li>
-            <strong>Personal de la empresa:</strong> Cumplir las normas de seguridad, utilizar correctamente los equipos
-            y comunicar cualquier riesgo o incidente.
-        </li>
-    </ul>
-
-    <p>
-        <br />
-    </p>
-
-    <h3>
-        <strong><a id="RESUMEN">Resumen por puesto</a></strong>
-    </h3>
-
-    <p>
-        <br />
-    </p>
-
-    <table border="1" align="center" valign="middle" width="80%;" cellpadding="10" cellspacing="5">
-        <tr align = "center">
-            <td style="width : 25% ">
-                <img src="../Imagenes/responsable.png" height="50"/>
+        <p>
             <br />
-                Responsable
-            </td>
-            <td style="width : 26% ">
-                <img src="../Imagenes/cumplir.png" height="70" />
-            <br />
-                Funciones principales
-            </td>
-            <td style="width : 26% ">
-                <img src="../Imagenes/relacion.png" height="50" />
-            <br />
-                Se relaciona con...
-            </td>
-        </tr>
-        <tr align = "center">
-            <td>
-                Responsable de equipos e información
-            </td>
-            <td>
-                Mantenimiento de equipos, actualizaciones, copias de seguridad e incidencias informáticas
-            </td>
-            <td>
-                Prevención de riesgos informáticos; 
-            <br />    
-                Gestión de incidentes
-            </td>
-        </tr>
-        <tr align = "center">
-            <td>
-                Responsable de prevención
-            </td>
-            <td>
-                Cumplimiento de las medidas laborales, detección de riesgos y aviso de situaciones peligrosas
-            </td>
-            <td>
-                Prevención de riesgos laborales; 
-            <br />
-                Seguridad física de las instalaciones; 
-            <br />
-                Prevención de riesgos eléctricos y químicos; 
-            <br />
-                Gestión de incidentes
-            </td>
-        </tr>
-        <tr align = "center">
-            <td>
-                Personal de la empresa
-            </td>
-            <td>
-                Cumplir las normas, usar bien los equipos y comunicar riesgos e incidentes
-            </td>
-            <td>
-                Todo el plan
-            </td>
-        </tr>
-    </table>
+        </p>
 
-    <p>
-        <br />
-    </p>
+        <h3>
+            <strong><a id="RESUMEN">Resumen por puesto</a></strong>
+        </h3>
 
-    <p>
-        Una misma persona puede asumir más de un cargo, según el tamaño de la empresa. 
-    <br />
-        Lo importante es que las funciones estén asignadas, que todo el personal conozca a quién debe dirigirse y que cualquier riesgo o
-        incidente se comunique sin retraso, tal y como se indica en el apartado de gestión de incidentes. 
-    <br />
-        De este modo, las medidas de prevención no quedan solo escritas, sino que cada persona sabe que le corresponde hacer.
-    </p>
+        <p>
+            <br />
+        </p>
 
-    <table border="0" width="100%;">
-        <tr>
-            <td align="left">
+        <table border="1" align="center" valign="middle" width="80%;" cellpadding="10" cellspacing="5">
+            <tr align="center">
+                <td style="width : 25% ">
+                    <img src="../Imagenes/responsable.png" height="50" />
+                    <br />
+                    Responsable
+                </td>
+                <td style="width : 26% ">
+                    <img src="../Imagenes/cumplir.png" height="70" />
+                    <br />
+                    Funciones principales
+                </td>
+                <td style="width : 26% ">
+                    <img src="../Imagenes/relacion.png" height="50" />
+                    <br />
+                    Se relaciona con...
+                </td>
+            </tr>
+            <tr align="center">
                 <td>
-                <img src="../Imagenes/Flecha simple arriba.png" height="50">
-            </td>
-            <td align="left" style="width: 100%;">
+                    Responsable de equipos e información
+                </td>
+                <td>
+                    Mantenimiento de equipos, actualizaciones, copias de seguridad e incidencias informáticas
+                </td>
+                <td>
+                    Prevención de riesgos informáticos;
+                    <br />
+                    Gestión de incidentes
+                </td>
+            </tr>
+            <tr align="center">
+                <td>
+                    Responsable de prevención
+                </td>
+                <td>
+                    Cumplimiento de las medidas laborales, detección de riesgos y aviso de situaciones peligrosas
+                </td>
+                <td>
+                    Prevención de riesgos laborales;
+                    <br />
+                    Seguridad física de las instalaciones;
+                    <br />
+                    Prevención de riesgos eléctricos y químicos;
+                    <br />
+                    Gestión de incidentes
+                </td>
+            </tr>
+            <tr align="center">
+                <td>
+                    Personal de la empresa
+                </td>
+                <td>
+                    Cumplir las normas, usar bien los equipos y comunicar riesgos e incidentes
+                </td>
+                <td>
+                    Todo el plan
+                </td>
+            </tr>
+        </table>
+
+        <p>
+            <br />
+        </p>
+
+        <p>
+            Una misma persona puede asumir más de un cargo, según el tamaño de la empresa.
+            <br />
+            Lo importante es que las funciones estén asignadas, que todo el personal conozca a quién debe dirigirse y
+            que cualquier riesgo o
+            incidente se comunique sin retraso, tal y como se indica en el apartado de gestión de incidentes.
+            <br />
+            De este modo, las medidas de prevención no quedan solo escritas, sino que cada persona sabe que le
+            corresponde hacer.
+        </p>
+
+        <table border="0" width="100%;">
+            <tr>
+                <td align="left">
+                <td>
+                    <img src="../Imagenes/Flecha simple arriba.png" height="50">
+                </td>
+                <td align="left" style="width: 100%;">
                     <h3><a href="#Inicio" title="inicio">Volver arriba </a></h3>
-                
-            </td>
+
+                </td>
 
 
-            <td align="right" valign="right">
-                <a href="Formación y Comunicación.html" title="Vuelve a la parte de arriba.">
-                    <h3>
-                        
+                <td align="right" valign="right">
+                    <a href="Formación y Comunicación.html" title="Vuelve a la parte de arriba.">
+                        <h3>
+
                             Siguiente
-                        
-                    </h3>
-                </a>
-            </td>
 
-            <td align="right" style="width: 4%">
-                <a href="Formación y Comunicación.html" title="Gestión de Incidentes">
-                    <img src="../Imagenes/Flecha simple siguiente.png" height="50" />
-                </a>
-            </td>
-        </tr>
+                        </h3>
+                    </a>
+                </td>
 
-    </table>
+                <td align="right" style="width: 4%">
+                    <a href="Formación y Comunicación.html" title="Gestión de Incidentes">
+                        <img src="../Imagenes/Flecha simple siguiente.png" height="50" />
+                    </a>
+                </td>
+            </tr>
+
+        </table>
+    </form>
 </body>
 
 </html>

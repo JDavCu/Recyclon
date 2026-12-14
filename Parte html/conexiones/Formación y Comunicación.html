@@ -3,437 +3,486 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="es">
 
 <head>
-    <title>Recyclon/ Formación y Comunicación</title>
+    <title>Recyclon/Formación y Comunicación </title>
     <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <style>
+        select.pequeño {
+            width: 140px;
+            /* Reduce el ancho */
+            height: 30px;
+            /* Reduce la altura */
+            padding: 2px 10px;
+            /* Menos espacio interior */
+            font-size: 13px;
+            /* Texto más compacto */
+            border: 0cap
+        }
+
+        table.pequeño {
+            width: 100%;
+            height: 20px;
+            padding: 2px 2px;
+        }
+
+        a.sc {
+
+            color: black;
+        }
+    </style>
 </head>
 
 <body>
-    <table width="100%">
-        <tr align="left">
-            <td style="width: 5%;">
+    <form action="">
 
-            </td>
-            <td style="width: 3%;">
-                <img src="../Imagenes/Flecha simple volver.png" height="35"/>
-            </td>
-            <td>
-                <a href="../Plan De Prevencion Estructurado 2.html">
-                    Volver
-                </a>
-            </td>
-        </tr>
-    </table>
+        <!-- Empezamos creando una tabla, ya que queremos colocar las cosas en el centro y de momento pensamos que es lo más conveniente, tanto por estética como por dificultad.-->
+        <table border="1" class="pequeño" cellspacing="0">
+            <tr>
+                <td style="width: 2%;">
+                    <img src="../Imagenes/emoji-marca-reciclaje.png" height="20">
+                </td>
+                <td style="width: 54%;">
+                    <strong>
+                        <big>
+                            Recyclon
+                        </big>
+                    </strong>
+                </td>
+                <td align="center" style="width: 8.75%;">
+                    <a href="../Plan De Prevencion Estructurado 2.html" class="sc">
+                        Inicio
+                    </a>
+                </td>
 
-    <!-- cabecera -->
-    <table border="0">
-        <tr align="center">
-            <td colspan="3">
-                <img src="../Imagenes/Formación y comunicación2.png" height=" 150"/>
-            </td>
-        </tr>
-        <tr align="center">
-            <td colspan="3">
-                PLAN DE PREVENCIÓN · RECYCLON
-            </td>
-        </tr>
-        <tr align="center">
-            <td colspan="3">
-                <h1> <a id="FORMACION">Formación y Comunicación</h1>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 20%;">
+                <td align="left" style="width: 12%;">
+                    <select onchange="if (this.value) window.location.href = this.value;" class="pequeño">
+                        <option value="Apartados">Apartados</option>
+                        <option value="Objetivos2.html">Objetivos</option>
+                        <option value="Alcance 2.html">Alcance</option>
+                        <option value="Identificación de Riesgos 2.html">Identificación de Riesgos</option>
+                        <option value="Evaluación y Clasificación de Riesgos 2.html">Evaluación y
+                            Clasificacion de Riesgos</option>
+                        <option value="Medidas de Prevención 2.html">Medidas de Prevención</option>
+                        <option value="Gestión de Incidentes 2.html">Gestión de Incidentes</option>
+                        <option value="Responsabilidades2.html">Responsabilidades</option>
+                        <option value="Formación y Comunicación.html">Formación y Comunicación</option>
 
-            </td>
-            <td align="center">
-                <p>
-                    El personal deberá recibir información adecuada sobre los riesgos de su puesto y las
-                    medidas
-                    de prevención correspondientes. Un plan solo funciona si las personas lo conocen y saben
-                    aplicarlo.
-                </p>
-            </td>
-            <td style="width:21%;">
+                    </select>
+                </td>
+                <td align="center" style="width: 8.75%;">
+                    Riesgos
+                </td>
+            </tr>
+        </table>
+        <!-- cabecera -->
+        <table border="0">
+            <tr align="center">
+                <td colspan="3">
+                    <img src="../Imagenes/Formación y comunicación2.png" height=" 150" />
+                </td>
+            </tr>
+            <tr align="center">
+                <td colspan="3">
+                    PLAN DE PREVENCIÓN · RECYCLON
+                </td>
+            </tr>
+            <tr align="center">
+                <td colspan="3">
+                    <h1> <a id="FORMACION">Formación y Comunicación</h1>
+                </td>
+            </tr>
+            <tr>
+                <td style="width: 20%;">
 
-            </td>
-        </tr>
-    </table>
+                </td>
+                <td align="center">
+                    <p>
+                        El personal deberá recibir información adecuada sobre los riesgos de su puesto y las
+                        medidas
+                        de prevención correspondientes. Un plan solo funciona si las personas lo conocen y saben
+                        aplicarlo.
+                    </p>
+                </td>
+                <td style="width:21%;">
 
-    <!-- Para un mayor "salto de linea" colocamos doble "<br />"-->
-    <p>
-        <br/>
-        <br/>
-    </p>
+                </td>
+            </tr>
+        </table>
 
-    <!-- índice -->
-    
-    <table align="center" border="0 " cellpadding="10" cellspacing="10">
-        <tr align="center">
-        <tr>
-            <td>
-                <a href="#CONTENIDO" title="Dirigete al contenido sobre la formación.">1.
-                    Contenido de la formación</a>
-            </td>
-            <td>
-                <a href="#RESUMEN" title="Dirigete a un resumen del tema.">2. Resumen del
-                    tema.</a>
-            </td>
+        <!-- Para un mayor "salto de linea" colocamos doble "<br />"-->
+        <p>
+            <br />
+            <br />
+        </p>
 
-            <td>
-                <a href="#MEDIOS" title="Dirigite a medios de comunicación">3. Medios de Comunicación.
-            </td>
-            <td>
+        <!-- índice -->
 
-            </td>
-        </tr>
-    </table>
+        <table align="center" border="0 " cellpadding="10" cellspacing="10">
+            <tr align="center">
+            <tr>
+                <td>
+                    <a href="#CONTENIDO" title="Dirigete al contenido sobre la formación.">1.
+                        Contenido de la formación</a>
+                </td>
+                <td>
+                    <a href="#RESUMEN" title="Dirigete a un resumen del tema.">2. Resumen del
+                        tema.</a>
+                </td>
+
+                <td>
+                    <a href="#MEDIOS" title="Dirigite a medios de comunicación">3. Medios de Comunicación.
+                </td>
+                <td>
+
+                </td>
+            </tr>
+        </table>
 
         <p>
-            <br/>
-            <br/>
+            <br />
+            <br />
         </p>
-    <!-- contenido -->
-    <h3>
-        <strong><big> <a id="CONTENIDO">1. Contenido de la Formación.</a></big></strong>
-    </h3>
+        <!-- contenido -->
+        <h3>
+            <strong><big> <a id="CONTENIDO">1. Contenido de la Formación.</a></big></strong>
+        </h3>
 
-    <p>
-        Formación y Comunicación incluirán:
-    </p>
-    <table border="1" align="center" style="width: 80%; " cellspacing="20" cellpadding="60">
-        <tr>
-            <td style="width: 50%;">
-                <img src="../Imagenes/ordenador.png" height="50"/>
-                <br/>
-                <br/>
-                <strong>
-                    <big>
-                        Uso seguro de los equipos informáticos.
-                    </big>
-                </strong>
-                <br/>
-                <br/>
-                Manejo correcto de los ordenadores, regletas y de los dispositivos, qué hacer ante una
-                avería o una batería dañada.
-            </td>
+        <p>
+            Formación y Comunicación incluirán:
+        </p>
+        <table border="1" align="center" style="width: 80%; " cellspacing="20" cellpadding="60">
+            <tr>
+                <td style="width: 50%;">
+                    <img src="../Imagenes/ordenador.png" height="50" />
+                    <br />
+                    <br />
+                    <strong>
+                        <big>
+                            Uso seguro de los equipos informáticos.
+                        </big>
+                    </strong>
+                    <br />
+                    <br />
+                    Manejo correcto de los ordenadores, regletas y de los dispositivos, qué hacer ante una
+                    avería o una batería dañada.
+                </td>
 
-            <td style="width:50%;">
-                <img src="../Imagenes/correo.png" height="50"/>
-                <br/>
-                <br/>
-                <strong>
-                    <big>
-                        Correos fraudulentos y amenazas digitales.
-                    </big>
-                </strong>
-                <br/>
-                <br/>
-                Cómo reconocer el phishing, enlaces sospechosos y los archivos adjuntos
-                peligrosos.
-            </td>
-        </tr>
+                <td style="width:50%;">
+                    <img src="../Imagenes/correo.png" height="50" />
+                    <br />
+                    <br />
+                    <strong>
+                        <big>
+                            Correos fraudulentos y amenazas digitales.
+                        </big>
+                    </strong>
+                    <br />
+                    <br />
+                    Cómo reconocer el phishing, enlaces sospechosos y los archivos adjuntos
+                    peligrosos.
+                </td>
+            </tr>
 
-        <tr>
-            <td>
-                <img src="../Imagenes/llave.png" height="50" />
-                <br />
-                <br />
-                <strong>
-                    <big>
-                        Contraseñas y datos personales.
-                    </big>
-                </strong>
-                <br />
-                <br />
-                Contraseñas seguras, autenticación en dos pasos y cuidado de los datos de
-                los clientes y proveedores.
-            </td>
+            <tr>
+                <td>
+                    <img src="../Imagenes/llave.png" height="50" />
+                    <br />
+                    <br />
+                    <strong>
+                        <big>
+                            Contraseñas y datos personales.
+                        </big>
+                    </strong>
+                    <br />
+                    <br />
+                    Contraseñas seguras, autenticación en dos pasos y cuidado de los datos de
+                    los clientes y proveedores.
+                </td>
 
-            <td>
-                <img src="../Imagenes/advertencia.png" height="50" />
-                <br />
-                <br />
-                <strong>
-                    <big>
-                        Caídas, golpes y sobreesfuerzos.
-                    </big>
-                </strong>
-                <br />
-                <br />
-                Orden en las zonas de paso, almacenamiento seguro y técnicas correctas para
-                mover el mobiliario.
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <img src="../Imagenes/silla.png" height="50" />
-                <br />
-                <br />
-                <strong>
-                    <big>
-                        Ergonomía y hábitos saludables.
-                    </big>
-                </strong>
-                <br />
-                <br />
-                Postura, pausas, iluminación y posición de las pantallas durante el trabajo.
-            </td>
+                <td>
+                    <img src="../Imagenes/advertencia.png" height="50" />
+                    <br />
+                    <br />
+                    <strong>
+                        <big>
+                            Caídas, golpes y sobreesfuerzos.
+                        </big>
+                    </strong>
+                    <br />
+                    <br />
+                    Orden en las zonas de paso, almacenamiento seguro y técnicas correctas para
+                    mover el mobiliario.
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="../Imagenes/silla.png" height="50" />
+                    <br />
+                    <br />
+                    <strong>
+                        <big>
+                            Ergonomía y hábitos saludables.
+                        </big>
+                    </strong>
+                    <br />
+                    <br />
+                    Postura, pausas, iluminación y posición de las pantallas durante el trabajo.
+                </td>
 
-            <td>
-                <img src="../Imagenes/puerta.png" height="50" />
-                <br />
-                <br />
-                <strong>
-                    <big>
-                        Emergencia y evacuación.
-                    </big>
-                </strong>
-                <br />
-                <br />
-                Vías de salida, medios de emergencia y a quien avisar.
-            </td>
-        </tr>
-    </table>
+                <td>
+                    <img src="../Imagenes/puerta.png" height="50" />
+                    <br />
+                    <br />
+                    <strong>
+                        <big>
+                            Emergencia y evacuación.
+                        </big>
+                    </strong>
+                    <br />
+                    <br />
+                    Vías de salida, medios de emergencia y a quien avisar.
+                </td>
+            </tr>
+        </table>
 
-    <!-- Colocamos un párrafo con un "<br />" para un salto de linea. -->
-    <p>
-        <br />
-    </p>
+        <!-- Colocamos un párrafo con un "<br />" para un salto de linea. -->
+        <p>
+            <br />
+        </p>
 
-    <h3>
-        <strong>
-            <big>
-                <a id="RESUMEN">
-                    2. Resumen por tema.
-                </a>
-            </big>
-        </strong>
-    </h3>
-
-    <p>
-        Propuesta orientativa de destinatarios y frecuencia.
-    </p>
-
-    <table border="1" align="center" width="80%; " cellpadding="30">
-        <tr>
-            <td style="width: 20%;">
-                TEMA
-            </td>
-            <td>
-                RIESGOS QUE PREVIENEN
-            </td>
-            <td>
-                AFECTAN A
-            </td>
-            <td>
-                CUÁNDO
-            </td>
-        </tr>
-
-        <tr>
-            <td>
-                Uso seguro de equipos informáticos.
-            </td>
-            <td>
-                Averías, descargas y fallos de equipos.
-            </td>
-            <td>
-                Todo el personal.
-            </td>
-            <td>
-                Al incorporarse y cada año.
-            </td>
-        </tr>
-
-        <tr>
-            <td>
-                Correos fraudulentos y amenazas digitales.
-            </td>
-            <td>
-                Malware, phishing y accesos no autorizados.
-            </td>
-            <td>
-                Todo el personal.
-            </td>
-            <td>
-                Cada año y ante nuevas amenazas.
-            </td>
-        </tr>
-
-        <tr>
-            <td>
-                Contraseñas y datos personales.
-            </td>
-            <td>
-                Accesos no autorizados, filtración y pérdida de datos.
-            </td>
-            <td>
-                Todo el personal.
-            </td>
-            <td>
-                Al incorporarse y cada año.
-            </td>
-        </tr>
-
-        <tr>
-            <td>
-                Caídas, golpes y sobreesfuerzos.
-            </td>
-            <td>
-                Caídas, lesiones al trasladar mobiliario y caída de objetos.
-            </td>
-            <td>
-                Personal de almacén y traslado.
-            </td>
-            <td>
-                Al incorporarse y antes de nuevas tareas.
-            </td>
-        </tr>
-
-        <tr>
-            <td>
-                Ergonomía y hábitos saludables.
-            </td>
-            <td>
-                Posturas inadecuadas, fatiga visual y estrés.
-            </td>
-            <td>
-                Personal de oficina.
-            </td>
-            <td>
-                Al incorporarse y realizar revisiones anuales.
-            </td>
-        </tr>
-
-        <tr>
-            <td>
-                Emergencia y evacuación.
-            </td>
-            <td>
-                Incendio y otras emergencias.
-            </td>
-            <td>
-                Todo el personal.
-            </td>
-            <td>
-                Al incorporarse y simulacros anuales.
-            </td>
-        </tr>
-    </table>
-
-    <h2>
-        <strong> 
-            <a id="MEDIOS"> 
-                3. Medios de comunicación
-            </a>
-        </strong>
-    </h2>
-
-    <p>
-        Las normas y los cambios importantes se comunicarán mediante reuniones, correo electrónico o
-        documentos internos.
-    </p>
-
-    <table border="1" align="center" width=" 80%;" cellspacing="20" cellpadding="30">
-        <tr>
-            <td style="width :33.33%;">
-                <img src="../Imagenes/reunión.png" height="50"/>
-                <br />
-                <br />
+        <h3>
+            <strong>
                 <big>
-                    <strong>Reuniones</strong>
+                    <a id="RESUMEN">
+                        2. Resumen por tema.
+                    </a>
                 </big>
-                <br />
-                <br />
-                Para explicar novedades, resolver dudas y recoger sugerencias del personal.
-            </td>
+            </strong>
+        </h3>
 
-            <td style="width :33.33%;">
-                <img src="../Imagenes/correo2.png" height="50" />
-                <br />
-                <br />
-                <strong>
+        <p>
+            Propuesta orientativa de destinatarios y frecuencia.
+        </p>
+
+        <table border="1" align="center" width="80%; " cellpadding="30">
+            <tr>
+                <td style="width: 20%;">
+                    TEMA
+                </td>
+                <td>
+                    RIESGOS QUE PREVIENEN
+                </td>
+                <td>
+                    AFECTAN A
+                </td>
+                <td>
+                    CUÁNDO
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    Uso seguro de equipos informáticos.
+                </td>
+                <td>
+                    Averías, descargas y fallos de equipos.
+                </td>
+                <td>
+                    Todo el personal.
+                </td>
+                <td>
+                    Al incorporarse y cada año.
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    Correos fraudulentos y amenazas digitales.
+                </td>
+                <td>
+                    Malware, phishing y accesos no autorizados.
+                </td>
+                <td>
+                    Todo el personal.
+                </td>
+                <td>
+                    Cada año y ante nuevas amenazas.
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    Contraseñas y datos personales.
+                </td>
+                <td>
+                    Accesos no autorizados, filtración y pérdida de datos.
+                </td>
+                <td>
+                    Todo el personal.
+                </td>
+                <td>
+                    Al incorporarse y cada año.
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    Caídas, golpes y sobreesfuerzos.
+                </td>
+                <td>
+                    Caídas, lesiones al trasladar mobiliario y caída de objetos.
+                </td>
+                <td>
+                    Personal de almacén y traslado.
+                </td>
+                <td>
+                    Al incorporarse y antes de nuevas tareas.
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    Ergonomía y hábitos saludables.
+                </td>
+                <td>
+                    Posturas inadecuadas, fatiga visual y estrés.
+                </td>
+                <td>
+                    Personal de oficina.
+                </td>
+                <td>
+                    Al incorporarse y realizar revisiones anuales.
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    Emergencia y evacuación.
+                </td>
+                <td>
+                    Incendio y otras emergencias.
+                </td>
+                <td>
+                    Todo el personal.
+                </td>
+                <td>
+                    Al incorporarse y simulacros anuales.
+                </td>
+            </tr>
+        </table>
+
+        <h2>
+            <strong>
+                <a id="MEDIOS">
+                    3. Medios de comunicación
+                </a>
+            </strong>
+        </h2>
+
+        <p>
+            Las normas y los cambios importantes se comunicarán mediante reuniones, correo electrónico o
+            documentos internos.
+        </p>
+
+        <table border="1" align="center" width=" 80%;" cellspacing="20" cellpadding="30">
+            <tr>
+                <td style="width :33.33%;">
+                    <img src="../Imagenes/reunión.png" height="50" />
+                    <br />
+                    <br />
                     <big>
-                        Correo electrónico
+                        <strong>Reuniones</strong>
                     </big>
-                </strong>
-                <br />
-                <br />
-                Para avisos rápidos, recordatorios y cambios en las normas.
-            </td>
+                    <br />
+                    <br />
+                    Para explicar novedades, resolver dudas y recoger sugerencias del personal.
+                </td>
 
-            <td style="width :33.33%;">
-                <img src="../Imagenes/documento.png" height="50" />
-                <br />
-                <br />
-                <strong>
-                    <big>
-                        Documentos internos
-                    </big>
-                </strong>
-                <br />
-                <br />
-                Para consultar el plan, los procedimientos y los teléfonos de emergencia.
-            </td>
-        </tr>
+                <td style="width :33.33%;">
+                    <img src="../Imagenes/correo2.png" height="50" />
+                    <br />
+                    <br />
+                    <strong>
+                        <big>
+                            Correo electrónico
+                        </big>
+                    </strong>
+                    <br />
+                    <br />
+                    Para avisos rápidos, recordatorios y cambios en las normas.
+                </td>
 
-    </table>
+                <td style="width :33.33%;">
+                    <img src="../Imagenes/documento.png" height="50" />
+                    <br />
+                    <br />
+                    <strong>
+                        <big>
+                            Documentos internos
+                        </big>
+                    </strong>
+                    <br />
+                    <br />
+                    Para consultar el plan, los procedimientos y los teléfonos de emergencia.
+                </td>
+            </tr>
 
-    <!-- En este párrafo volvemos a colocar doble "<br />" para un mayor "salto de linea". -->
-    <p>
-        <br />
-        <br />
+        </table>
 
-    </p>
+        <!-- En este párrafo volvemos a colocar doble "<br />" para un mayor "salto de linea". -->
+        <p>
+            <br />
+            <br />
 
-    <table border="0" width="90%;" cellpadding="40" align="center">
-        <tr>
-            <td>
-                Además de recibir información, el personal podrá comunicar dudas, riesgos y
-                propuestas de
-                mejora a los responsables. La formación se repetirá de forma periódica y siempre
-                que cambien
-                las tareas, los equipos o las instalaciones.
-                <br />
-                Se aprovecharán los incidentes 
-                registrados
-                para reforzar los temas donde más fallos haya. Así, el plan se mantiene vivo, el
-                personal
-                sabe cómo actuar y los riesgos se reducen con el tiempo.
+        </p>
 
-            </td>
-        </tr>
-    </table>
+        <table border="0" width="90%;" cellpadding="40" align="center">
+            <tr>
+                <td>
+                    Además de recibir información, el personal podrá comunicar dudas, riesgos y
+                    propuestas de
+                    mejora a los responsables. La formación se repetirá de forma periódica y siempre
+                    que cambien
+                    las tareas, los equipos o las instalaciones.
+                    <br />
+                    Se aprovecharán los incidentes
+                    registrados
+                    para reforzar los temas donde más fallos haya. Así, el plan se mantiene vivo, el
+                    personal
+                    sabe cómo actuar y los riesgos se reducen con el tiempo.
 
-    <table border="0" width="100%;">
+                </td>
+            </tr>
+        </table>
 
-        <tr>
-            <td align="left" style="width: 4%">
-                <a href="#FORMACION" title="Vuelve a la parte de arriba.">
-                    <img src="../Imagenes/Flecha simple arriba.png" height="35" />
-                </a>
-            </td>
+        <table border="0" width="100%;">
 
-            <td align="left" valign="left">
-                <a href="#FORMACION" title="Vuelve a la parte de arriba.">
-                            Volver arriba
-                </a>
-            </td>
+            <tr>
+                <td align="left" style="width: 4%">
+                    <a href="#FORMACION" title="Vuelve a la parte de arriba.">
+                        <img src="../Imagenes/Flecha simple arriba.png" height="35" />
+                    </a>
+                </td>
 
-            <td align="right" valign="right">
-                <a href="../Plan De Prevencion Estructurado 2.html" title="Vuelve a la parte de arriba.">
-                            Volver a Inicio
-                </a>
-            </td>
+                <td align="left" valign="left">
+                    <a href="#FORMACION" title="Vuelve a la parte de arriba.">
+                        Volver arriba
+                    </a>
+                </td>
 
-            <td align="right" style="width: 4%">
-                <a href="Formación y Comunicación.html" title="Gestión de Incidentes">
-                    <img src="../Imagenes/Flecha simple siguiente.png" height="35" />
-                </a>
-            </td>
-        </tr>
-    </table>
+                <td align="right" valign="right">
+                    <a href="../Plan De Prevencion Estructurado 2.html" title="Vuelve a la parte de arriba.">
+                        Volver a Inicio
+                    </a>
+                </td>
 
+                <td align="right" style="width: 4%">
+                    <a href="Formación y Comunicación.html" title="Gestión de Incidentes">
+                        <img src="../Imagenes/Flecha simple siguiente.png" height="35" />
+                    </a>
+                </td>
+            </tr>
+        </table>
+    </form>
 </body>
 
 </html>

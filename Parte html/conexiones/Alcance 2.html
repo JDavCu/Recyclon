@@ -5,32 +5,77 @@
 <head>
     <title>Recyclon/Alcance </title>
     <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <style>
+        select.pequeño {
+            width: 140px;
+            /* Reduce el ancho */
+            height: 30px;
+            /* Reduce la altura */
+            padding: 2px 10px;
+            /* Menos espacio interior */
+            font-size: 13px;
+            /* Texto más compacto */
+            border: 0cap
+        }
+        table.pequeño{
+            width: 100%;
+            height: 20px;
+            padding: 2px 2px;
+        }
+        a.sc{
+            
+            color: black;
+        }
+    </style>
 </head>
 
 <body>
-<!-- Empezamos creando una tabla, ya que queremos colocar las cosas en el centro y de momento pensamos que es lo más conveniente, tanto por estética como por dificultad.-->
-    <table width ="100%">
-        <tr align="left">
-            <td style="width: 5%;">
+    <form action="">
 
-            </td >
-            <td style="width: 3%;" id="Alcance">
-            <!-- Colocamos el "height" a 30 porque consideramos que de esta manera no crea ruido visual pero a la misma vez no es tan pequeña.-->
-                <img src="../Imagenes/Flecha simple volver.png" height="30"/>
-            </td>
-            <td>
-            <!-- Hemos pensado que es mejor colocar el enlace tanto en la imagen como en el texto porque asi el usuario, pinche donde piche, funcionará.-->
-              <a href ="../Plan De Prevencion Estructurado 2.html" title="Volver al Plan de Prevención.">
-                    Volver
-                </a>
-            </td>
-        </tr>
-    </table>
-    <table width="100%">
-        <tr align="center">
-            <td>
-                <img src="../Imagenes/Alcance2.png" height="150"/>
-            </td>
+        <!-- Empezamos creando una tabla, ya que queremos colocar las cosas en el centro y de momento pensamos que es lo más conveniente, tanto por estética como por dificultad.-->
+        <table  border="1" class="pequeño" cellspacing ="0">
+            <tr>
+                <td style="width: 2%;">
+                    <img src="../Imagenes/emoji-marca-reciclaje.png" height="20">
+                </td>
+                <td style="width: 54%;">
+                    <strong>
+                        <big>
+                            Recyclon
+                        </big>
+                    </strong>
+                </td>
+                <td align="center" style="width: 8.75%;">
+                    <a href="../Plan De Prevencion Estructurado 2.html" class="sc">
+                        Inicio
+                    </a>
+                </td>
+                
+                <td align="left" style="width: 12%;">
+                    <select onchange="if (this.value) window.location.href = this.value;" class="pequeño">
+                        <option value="Apartados">Apartados</option>
+                        <option value="Objetivos2.html">Objetivos</option>
+                        <option value="Alcance 2.html">Alcance</option>
+                        <option value="Identificación de Riesgos 2.html">Identificación de Riesgos</option>
+                        <option value="Evaluación y Clasificación de Riesgos 2.html">Evaluación y
+                            Clasificacion de Riesgos</option>
+                        <option value="Medidas de Prevención 2.html">Medidas de Prevención</option>
+                        <option value="Gestión de Incidentes 2.html">Gestión de Incidentes</option>
+                        <option value="Responsabilidades2.html">Responsabilidades</option>
+                        <option value="Formación y Comunicación.html">Formación y Comunicación</option>
+
+                    </select>
+                </td>
+                <td align="center" style="width: 8.75%;">
+                    Riesgos
+                </td>
+            </tr>
+        </table>
+        <table width="100%">
+            <tr align="center">
+                <td>
+                    <img src="../Imagenes/Alcance2.png" height="150"/>
+                </td>
         </tr>
         <tr align="center">
             <td>
@@ -62,64 +107,64 @@
         <tr align="center">
             <td style="width: 33.33%;">
                 <strong><big><a href="#AMBITO" title="Dirigete a ver el ámbito de actividad.">Ámbito de
-                            actividad</a></big></strong>
-                <br />
-                <img src="../Imagenes/ambito de actividad.png" height="80" />
-            </td>
-            <td style="width: 33.33%;">
-                <strong><big><a href="#RIESGO" title="Dirigete a ver los riesgos contemplados.">Riesgo
-                            Contemplados</a></big></strong>
-                <br />
-                <img src="../Imagenes/Riesgos contemplados.png" height="80" />
-            </td>
-            <td style="width: 33.33%;">
-                <strong><big><a href="#LIMITACIONES"
+                    actividad</a></big></strong>
+                    <br />
+                    <img src="../Imagenes/ambito de actividad.png" height="80" />
+                </td>
+                <td style="width: 33.33%;">
+                    <strong><big><a href="#RIESGO" title="Dirigete a ver los riesgos contemplados.">Riesgo
+                        Contemplados</a></big></strong>
+                        <br />
+                        <img src="../Imagenes/Riesgos contemplados.png" height="80" />
+                    </td>
+                    <td style="width: 33.33%;">
+                        <strong><big><a href="#LIMITACIONES"
                             title="Dirigete a ver las limitaciones.">Limitaciones</a></big></strong>
-                <br />
-                <img src="../Imagenes/Limitaciones.png" height="80" />
-            </td>
-        </tr>
-    </table>
-    <p>
-        <br />
-    </p>
-    <table width="100%" border="0">
-        <tr>
-            <td style="width: 5%;" rowspan="5">
-
-            </td>
-            <td>
-                <h3>
-                    <strong> <a id="AMBITO">Ámbito de actividad</a></strong>
-                </h3>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                El plan abarca las actividades habituales de la empresa:
-            </td>
-        </tr>
-    </table>
-    <table align="center" width="80%" cellspacing="20" cellpadding="60" border="1">
-        <tr>
-            <td style="width: 50%;">
-                <img src="../Imagenes/equipos informaticos.png" height="80" />
-                <br />
-                <h3>
-                    Uso de equipos informáticos:
-                </h3>
-                Ordenafores,impresoras, teléfonos y demás dispositivos de
-                oficina, así como las cuentas, programas y redes que se utilizan para trabajar.
-            </td>
-            <td>
-                <img src="../Imagenes/Gestión información comercial.png" height="80" />
-                <br />
-                <h3>
-                    Gestión de información comercial:
-                </h3>
-                Manejo de presupuestos, pedidos, facturas, contratos y
-                comunicaciones con clientes y proveedores, tanto en formato digital como en papel.
-            </td>
+                            <br />
+                            <img src="../Imagenes/Limitaciones.png" height="80" />
+                        </td>
+                    </tr>
+                </table>
+                <p>
+                    <br />
+                </p>
+                <table width="100%" border="0">
+                    <tr>
+                        <td style="width: 5%;" rowspan="5">
+                            
+                        </td>
+                        <td>
+                            <h3>
+                                <strong> <a id="AMBITO">Ámbito de actividad</a></strong>
+                            </h3>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            El plan abarca las actividades habituales de la empresa:
+                        </td>
+                    </tr>
+                </table>
+                <table align="center" width="80%" cellspacing="20" cellpadding="60" border="1">
+                    <tr>
+                        <td style="width: 50%;">
+                            <img src="../Imagenes/equipos informaticos.png" height="80" />
+                            <br />
+                            <h3>
+                                Uso de equipos informáticos:
+                            </h3>
+                            Ordenafores,impresoras, teléfonos y demás dispositivos de
+                            oficina, así como las cuentas, programas y redes que se utilizan para trabajar.
+                        </td>
+                        <td>
+                            <img src="../Imagenes/Gestión información comercial.png" height="80" />
+                            <br />
+                            <h3>
+                                Gestión de información comercial:
+                            </h3>
+                            Manejo de presupuestos, pedidos, facturas, contratos y
+                            comunicaciones con clientes y proveedores, tanto en formato digital como en papel.
+                        </td>
         </tr>
         <tr>
             <td style="width: 50%;">
@@ -147,7 +192,7 @@
     <table width="100%">
         <tr>
             <td rowspan="2" style="width: 5%;">
-
+                
             </td>
             <td>
                 <h3>
@@ -193,14 +238,14 @@
                 personal y comercial de clientes y proveedores, conforme a la normativa vigente sobre protección de
                 datos.
             </td>
-
+            
         </tr>
     </table>
     
     <!-- Para tener mayor separación, hemos colocado un párrafo.-->
     <p>
     </p>
-
+    
     <table width="100%">
         <tr>
             <!-- Para que el texto pueda aparecer -->
@@ -218,18 +263,18 @@
                 si es necesario.
             </td>
             <td style="width: 5%;">
-
+                
             </td>
         </tr>
     </table>
     
     <p>
     </p>
-
+    
     <table border="0" width="100%;">
         <tr>
             <td style="width: 5%;">
-
+                
             </td>
             <td>
                 <img src="../Imagenes/Flecha simple arriba.png" height="35" />
@@ -245,17 +290,18 @@
                 </a>
             </td>
             <td>
-                 <img src="../Imagenes/Flecha simple siguiente.png" height="35"/>
+                <img src="../Imagenes/Flecha simple siguiente.png" height="35"/>
             </td>
             <td style="width: 5%;">
-
+                
             </td>
         </tr>
-
+        
     </table>
-
-
-
+    
+    
+    
+    </form>
 </body>
 
 </html>
