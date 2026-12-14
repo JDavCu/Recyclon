@@ -3,7 +3,7 @@ package org.zabalburu.ui;
 import org.zabalburu.ichueca.terminalUtils.utils.TerminalANSI;
 import org.zabalburu.ichueca.terminalUtils.utils.VisorImagenes;
 
-import org.zabalburu.domine.Clientes;
+import org.zabalburu.domain.Clientes;
 
 public class Pantalla {
 
