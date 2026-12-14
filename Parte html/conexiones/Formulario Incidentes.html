@@ -8,13 +8,9 @@
     <style>
         select.pequeño {
             width: 140px;
-            /* Reduce el ancho */
             height: 30px;
-            /* Reduce la altura */
             padding: 2px 10px;
-            /* Menos espacio interior */
             font-size: 13px;
-            /* Texto más compacto */
             border: 0cap
         }
 
@@ -26,7 +22,7 @@
 
         a.sc {
 
-            color: black;
+            color: rgb(255, 0, 0);
         }
     </style>
 </head>
@@ -92,10 +88,10 @@
             <br />
             <br />
         </p>
-        <table width ="100%" >
+        <table width="100%">
             <tr>
                 <td rowspan="2">
-                    <img src="../Imagenes/Plan de emergencia y autoprotección.png" alt="Imagen de Emergencia" >
+                    <img src="../Imagenes/Plan de emergencia y autoprotección.png" alt="Imagen de Emergencia">
                 </td>
                 <td>
                     <strong>
@@ -111,61 +107,40 @@
             </tr>
         </table>
         <p>
-            <br/>
-            <br/>
+            <br />
+            <br />
         </p>
         <table width="100%">
             <tr>
-                <td style="width: 25%;">
-                    <fieldset>
-                        <legend>
-                            Tipo de Incidente
-                        </legend>
-                        <label>
-                            Incidente :
-                        </label>
-                        <br />
-                        <input type="radio" id="Incidente Ergonómico" name="Tipo de Incidente">
-                        <label for="Incidente Ergonómico">
-                            Ergonomico
-                        </label>
-                        <br />
-                        <input type="radio" id="Incidente Físico" name="Tipo de Incidente">
-                        <label for="Incidente Físico">
-                            Físico
-                        </label>
-                        <br />
-                        <input type="radio" id="Incidente Psicosociales" name="Tipo de Incidente">
-                        <label for="Incidente Psicosociales">
-                            Psicosociales
-                        </label>
-                        <br />
-                        <input type="radio" id="Incidente Químicos" name="Tipo de Incidente">
-                        <label for="Incidente Químicos">
-                            Químicos
-                        </label>
-                        <br />
-                        <input type="radio" id="Incidente Eléctricos" name="Tipo de Incidente">
-                        <label for="Incidente Eléctricos">
-                            Eléctricos
-                        </label>
-                        <br />
-                        <input type="radio" id="Incidente Informáticos" name="Tipo de Incidente">
-                        <label for="Incidente Informáticos">
-                            Informáticos
-                        </label>
-                        <br />
-                        <input type="radio" name="Tipo de Incidente" id="Incidente Organizativos">
-                        <label for="Incidente Organizativos">
-                            Organizativos
+                <td rowspan="2" style="width: 5%;">
+
+                </td>
+                <td style="width: 50%;">
+                    
+                        <label for="nombre">
+                            Nombre y Apellido
+
                         </label>
 
-                    </fieldset>
                 </td>
                 <td>
+                    <label for="Correo">
+                        Correo Eléctronico
+                    </label>
+                </td>
+                <td rowspan="2" style="width: 5%;">
 
                 </td>
             </tr>
+            <tr>
+                <td>
+                    <input type="text" name="Nombre y Apellido" id="nombre" value="Tu nombre" >
+                </td>
+                <td>
+                    <input type="text" name="Correo" id="Correo" value="Como Localizarte">
+                </td>
+            </tr>
+
         </table>
     </form>
 </body>
