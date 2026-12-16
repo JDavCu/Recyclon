@@ -50,4 +50,14 @@ public class MuebleDAOMemoria implements MuebleDAO {
         return false;
     }
 
+    @Override
+    public double precioMueble(double precioMueble) {
+        return precioMueble;
+    }
+
+    @Override
+    public double precioConIva(double precioMueble, double iva) {
+        return precioMueble * (1 + iva);
+    }
+
 }
