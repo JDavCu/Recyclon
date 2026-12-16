@@ -1,21 +1,16 @@
 package org.zabalburu.view;
 
-import java.lang.ModuleLayer.Controller;
 import java.util.Scanner;
 
-public class VistaConsola{
+public class PantallaLectura {
+    
+     private final Scanner scanner;
 
-    private final Controller controlador;
+     public PantallaLectura(Scanner scanner){
+        this.scanner = scanner;
+     }
 
-    private final Scanner scanner;
-
-    public VistaConsola(Controller controlador, Scanner scanner){
-
-        this.controlador = controlador;
-        this.scanner = scanner; 
-    }
-
-    private String leerTexto(String mensaje){
+     public String leerTexto(String mensaje){
         String texto;
         do{
             System.out.println(mensaje);
@@ -24,7 +19,7 @@ public class VistaConsola{
         return texto;
     }
 
-    private int leerEntero(String mensaje){
+    public int leerEntero(String mensaje){
         System.out.println(mensaje);
         while (!scanner.hasNextInt()) {
             System.out.println("Debe ser un numero entero." + mensaje);
@@ -35,7 +30,7 @@ public class VistaConsola{
         return valor;
     }
 
-    private double leerDouble(String mensaje) {
+    public double leerDouble(String mensaje) {
         System.out.println(mensaje);
         while(!scanner.hasNextDouble()){
             System.out.println("Debe ser un numero decimal." + mensaje);
@@ -46,14 +41,4 @@ public class VistaConsola{
         return valor; 
         
     }
-
-    public void inicioTrabajador(){
-        
-    }
-
-    public void mostrarMenu(){
-        
-    }
-
-
 }
