@@ -14,9 +14,9 @@ public class ClientesDAOMemoria implements ClientesDAO {
     }
 
     @Override
-    public Clientes buscarPorIDCliente(String idcliente) {
+    public Clientes buscarPorIDCliente(int idcliente) {
         for (Clientes cliente : this.clientes) {
-            if (cliente.getIDcliente() == Integer.parseInt(idcliente)) {
+            if (cliente.getIDcliente() == idcliente) {
                 return cliente;
             }
         }

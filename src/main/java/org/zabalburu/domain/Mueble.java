@@ -1,5 +1,6 @@
 package org.zabalburu.domain;
-import java.util.Date;
+import java.time.LocalDate;
+
 
 public class Mueble {
     private String idMueble;
@@ -9,10 +10,10 @@ public class Mueble {
     private String descripcion;
     private String estado;
     private double precioAdquisicion;
-    private Date fechaAdquisicion;
+    private LocalDate fechaAdquisicion;
     
     public Mueble(String idMueble, String nombre, String marca, String modelo, String descripcion, String estado,
-            double precioAdquisicion, Date fechaAdquisicion) {
+            double precioAdquisicion, LocalDate fechaAdquisicion) {
         
         this.idMueble = idMueble;
         this.nombre = nombre;
@@ -84,11 +85,11 @@ public class Mueble {
         }
     }
 
-    public Date getFechaAdquisicion() {
+    public LocalDate getFechaAdquisicion() {
         return fechaAdquisicion;
     }
 
-    public void setFechaAdquisicion(Date fechaAdquisicion) {
+    public void setFechaAdquisicion(LocalDate fechaAdquisicion) {
         this.fechaAdquisicion = fechaAdquisicion;
     }
 
