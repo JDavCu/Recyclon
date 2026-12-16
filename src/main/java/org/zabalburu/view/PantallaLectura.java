@@ -4,11 +4,15 @@ import java.util.Scanner;
 
 import org.zabalburu.ichueca.terminalUtils.utils.TerminalANSI;
 
+
+
 public class PantallaLectura {
 
     private final Scanner scanner;
+    
 
     public PantallaLectura(Scanner scanner) {
+        
         this.scanner = scanner;
     }
 
@@ -18,10 +22,12 @@ public class PantallaLectura {
 
             System.out.print(TerminalANSI.goTo(a, b));
             System.out.flush();
-            texto = scanner.nextLine();
+            texto = scanner.nextLine().trim();
         } while (texto.isEmpty());
         return texto;
     }
+
+    
 
     public int leerEntero(String mensaje) {
         System.out.println(mensaje);
@@ -45,17 +51,7 @@ public class PantallaLectura {
         return valor;
 
     }
-    public String leerPassword(int fila, int columna){
-    String texto;
-    do {
-        System.out.print(TerminalANSI.goTo(fila, columna));
-        System.out.print("\u001B[8m");   // texto oculto
-        System.out.flush();
-        texto = scanner.nextLine();
-        System.out.print("\u001B[0m");   // volver a normal
-    } while (texto.isEmpty());
-    System.out.print(TerminalANSI.goTo(fila, columna) + "*".repeat(texto.length()));
-    System.out.flush();
-    return texto;
-}
+
+    
+
 }

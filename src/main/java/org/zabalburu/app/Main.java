@@ -1,16 +1,47 @@
 package org.zabalburu.app;
 import java.util.Scanner;
 
-import org.zabalburu.domain.Banco;
-import org.zabalburu.domain.Clientes;
-import org.zabalburu.domain.CuentasTrabajadores;
+import org.zabalburu.Controlador.Controlador;
+import org.zabalburu.DAO.ClientesDAO;
+import org.zabalburu.DAO.ClientesDAOMemoria;
+import org.zabalburu.DAO.CuentasTrabajadoresDAO;
+import org.zabalburu.DAO.CuentasTrabajadoresDAOMemoria;
+import org.zabalburu.DAO.MuebleDAO;
+import org.zabalburu.DAO.MuebleDAOMemoria;
+import org.zabalburu.DAO.ProveedoresDAO;
+import org.zabalburu.DAO.ProveedoresDAOMemoria;
+import org.zabalburu.view.PantallaCarga;
 import org.zabalburu.view.PantallaInicio;
+import org.zabalburu.view.PantallaLectura;
+import org.zabalburu.view.PantallaVerificacion;
 
 
 public class Main {
     public static void main(String[] args) {
 
-        CuentasTrabajadores cs = new CuentasTrabajadores("Unax", "1234");
+        CuentasTrabajadoresDAO cuentasTrabajadoresDAO = new CuentasTrabajadoresDAOMemoria();
+        ClientesDAO clientesDAO = new ClientesDAOMemoria();
+        MuebleDAO muebleDAO = new MuebleDAOMemoria();
+        ProveedoresDAO proveedoresDAO = new ProveedoresDAOMemoria();
+
+        Controlador ct = new Controlador(cuentasTrabajadoresDAO, clientesDAO, muebleDAO, proveedoresDAO);
+
+        PantallaLectura pl = new PantallaLectura(new Scanner(System.in));
+
+        PantallaCarga pc = new PantallaCarga();
+
+        PantallaInicio pt = new PantallaInicio(new Scanner(System.in), pl, ct, pc);
+
+        PantallaVerificacion pv = new PantallaVerificacion(ct);
+        datosDeEjemplo(ct);
+        pt.inicioTrabajador(pv);
+    }
+        private static void datosDeEjemplo(Controlador controlador){
+            controlador.registrarCuenta("Unax", "1234");
+            controlador.registrarCuenta("Flavio", "juanito alcachofa");
+        }
+
+        
 }
-}
+
     

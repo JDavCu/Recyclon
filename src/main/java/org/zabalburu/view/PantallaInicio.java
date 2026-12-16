@@ -3,24 +3,26 @@ package org.zabalburu.view;
 import java.util.List;
 import java.util.Scanner;
 
-import org.zabalburu.DAO.CuentasTrabajadoresDAO;
-import org.zabalburu.controller.Controller;
+import org.zabalburu.Controlador.Controlador;
 import org.zabalburu.domain.CuentasTrabajadores;
 import org.zabalburu.ichueca.terminalUtils.utils.TerminalANSI;
 import org.zabalburu.ichueca.terminalUtils.utils.VisorImagenes;
 import org.zabalburu.view.PantallaLectura;
 
+
 public class PantallaInicio {
 
-        private final Controller controlador;
+        private final Controlador controlador;
         private final VisorImagenes visor;
         private final Scanner scanner;
         private final PantallaLectura pantallaLectura;
         private String usuario;
         private String contrasena;
+        private final PantallaCarga pantallaCarga;
 
-        public PantallaInicio(Scanner scanner, PantallaLectura pantallaLectura, Controller controlador) {
+        public PantallaInicio(Scanner scanner, PantallaLectura pantallaLectura, Controlador controlador, PantallaCarga pantallaCarga) {
 
+                this.pantallaCarga = pantallaCarga;
                 this.controlador = controlador;
                 this.visor = new VisorImagenes();
                 visor.establecerTamaño(18, 8);
@@ -29,7 +31,7 @@ public class PantallaInicio {
                 this.pantallaLectura = pantallaLectura;
         }
 
-        public void inicioTrabajador() {
+        public void inicioTrabajador(PantallaVerificacion pantallaVerificacion) {
 
                 System.out.println(
                                 TerminalANSI.RESET +
@@ -122,116 +124,17 @@ public class PantallaInicio {
                                                 TerminalANSI.CLEAR_SCREEN +
                                                 TerminalANSI.GO_HOME);
 
-                verificacionUsuario();
+                pantallaCarga.mostrarCarga("Verificando Usuario y Contraseña", 2);
+                pantallaVerificacion.verificacionUsuario(usuario, contrasena);
+                
 
-                System.out.print(TerminalANSI.goTo(26, 1));
+                System.out.print(TerminalANSI.goTo(27, 1));
                 System.out.flush();
+
 
         }
 
-        public void UsuarioIncorrecto() {
-
-                System.out.println(
-                                TerminalANSI.RESET +
-                                                TerminalANSI.CLEAR_SCREEN +
-                                                TerminalANSI.GO_HOME);
-
-                escribir(
-                                5,
-                                15,
-                                TerminalANSI.BOLD + TerminalANSI.CYAN + "Usuario o Contraseña incorrecta"
-                                                + TerminalANSI.RESET);
-
-                escribir(
-                                3,
-                                3,
-                                TerminalANSI.CYAN +
-                                                "┌" + "─".repeat(55) + "┐" +
-                                                TerminalANSI.RESET);
-                for (int fila = 4; fila < 8; fila++) {
-                        escribir(
-                                        fila,
-                                        3,
-                                        TerminalANSI.CYAN +
-                                                        "│" +
-                                                        TerminalANSI.RESET);
-
-                        escribir(
-                                        fila,
-                                        59,
-                                        TerminalANSI.CYAN +
-                                                        "│" +
-                                                        TerminalANSI.RESET);
-                }
-                escribir(
-                                8,
-                                3,
-                                TerminalANSI.CYAN +
-                                                "└" + "─".repeat(55) + "┘" +
-                                                TerminalANSI.RESET);
-
-                visor.establecerTamaño(7, 12);
-
-                System.out.print(TerminalANSI.goTo(4, 5));
-                System.out.flush();
-
-                visor.mostrar("imagenespro/advertencia.png");
-
-                System.out.println(TerminalANSI.goTo(10, 1));
-                System.out.flush();
-        }
-
-        public void UsuarioCorrecto() {
-
-                System.out.println(
-                                TerminalANSI.RESET +
-                                                TerminalANSI.CLEAR_SCREEN +
-                                                TerminalANSI.GO_HOME);
-
-                escribir(
-                                5,
-                                15,
-                                TerminalANSI.BOLD + TerminalANSI.CYAN + "Usuario o Contraseña Correcta"
-                                                + TerminalANSI.RESET);
-
-                escribir(
-                                3,
-                                3,
-                                TerminalANSI.CYAN +
-                                                "┌" + "─".repeat(55) + "┐" +
-                                                TerminalANSI.RESET);
-                for (int fila = 4; fila < 8; fila++) {
-                        escribir(
-                                        fila,
-                                        3,
-                                        TerminalANSI.CYAN +
-                                                        "│" +
-                                                        TerminalANSI.RESET);
-
-                        escribir(
-                                        fila,
-                                        59,
-                                        TerminalANSI.CYAN +
-                                                        "│" +
-                                                        TerminalANSI.RESET);
-                }
-                escribir(
-                                8,
-                                3,
-                                TerminalANSI.CYAN +
-                                                "└" + "─".repeat(55) + "┘" +
-                                                TerminalANSI.RESET);
-
-                visor.establecerTamaño(7, 12);
-
-                System.out.print(TerminalANSI.goTo(4, 5));
-                System.out.flush();
-
-                visor.mostrar("imagenespro/advertencia.png");
-
-                System.out.println(TerminalANSI.goTo(10, 1));
-                System.out.flush();
-        }
+        
 
         private void escribir(int fila, int columna, String texto) {
                 System.out.println(
@@ -265,22 +168,8 @@ public class PantallaInicio {
                                 TerminalANSI.CYAN +
                                                 "└" + "─".repeat(86) + "┘" +
                                                 TerminalANSI.RESET);
-
         }
 
-        public void verificacionUsuario() {
-                if (controlador.verificarLogin(usuario, contrasena)) {
-                        UsuarioCorrecto();
-                } else {
-                        UsuarioIncorrecto();
-                }
-        }
+        
 
-        public static void main(String[] args) {
-                Scanner sc = new Scanner(System.in);
-
-                PantallaInicio vc = new PantallaInicio(sc, new PantallaLectura(sc), null);
-
-                vc.inicioTrabajador();
-        }
 }
