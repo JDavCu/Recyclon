@@ -11,5 +11,7 @@ public interface MuebleDAO{
     List<Mueble> ListarMuebles();
     boolean actualizarMuebles(Mueble mueble);
     boolean eliminarMueble(String idMueble);
+    double precioMueble (double precioMueble);
+    double precioConIva (double precioMueble, double iva);
 
 }
