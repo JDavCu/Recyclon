@@ -14,16 +14,6 @@ public class ClientesDAOMemoria implements ClientesDAO {
     }
 
     @Override
-    public Clientes buscarPorIDCliente(int idcliente) {
-        for (Clientes cliente : this.clientes) {
-            if (cliente.getIDcliente() == idcliente) {
-                return cliente;
-            }
-        }
-        return null;
-    }
-
-    @Override
     public List<Clientes> listarClientes(){
         return new ArrayList<>(this.clientes);
 
@@ -31,7 +21,7 @@ public class ClientesDAOMemoria implements ClientesDAO {
     @Override
     public boolean actualizarCliente(Clientes cliente){
         for (int i = 0; i < clientes.size(); i++){
-            if (clientes.get(i).getIDcliente() == cliente.getIDcliente()){
+            if (clientes.get(i).getDni_Nie().equals(cliente.getDni_Nie())){
                 clientes.set(i, cliente);
                 return true;
             }
@@ -43,7 +33,7 @@ public class ClientesDAOMemoria implements ClientesDAO {
     @Override
     public boolean eliminarCliente(String idcliente){
         for (int i = 0; i < clientes.size(); i++){
-            if (clientes.get(i).getIDcliente() == Integer.parseInt(idcliente)){
+            if (clientes.get(i).getDni_Nie().equals(idcliente)){
                 clientes.remove(i);
                 return true;
             }
