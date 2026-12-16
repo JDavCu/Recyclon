@@ -37,13 +37,12 @@ public class PantallaInicio {
                                 TerminalANSI.BOLD + TerminalANSI.CYAN + "Usuario" + TerminalANSI.RESET);
 
                 escribir(
-                                14,
+                                13,
                                 45,
                                 TerminalANSI.BOLD + TerminalANSI.CYAN + "Contraseña" + TerminalANSI.RESET);
 
-                escribir(4, 15, "");
+                escribir(5, 15, "");
                 System.out.flush();
-                visor.getAlineacion();
                 visor.establecerTamaño(30, 15);
                 visor.mostrar("imagenespro/cliente.png");
 
@@ -53,33 +52,64 @@ public class PantallaInicio {
                                 TerminalANSI.CYAN +
                                                 "┌" + "─".repeat(20) + "┐" +
                                                 TerminalANSI.RESET);
-                for (int fila = 11; fila < 13; fila++) {
+                for (int fila = 11; fila < 12; fila++) {
                         escribir(
                                         fila,
                                         44,
                                         TerminalANSI.CYAN +
                                                         "│" +
                                                         TerminalANSI.RESET);
-                        }
-                        for (int fila = 11; fila < 13; fila++){
-                                escribir(
-                                                fila,
-                                                47,
-                                                TerminalANSI.CYAN +
-                                                                "│" +
-                                                                TerminalANSI.RESET);
+
+                        escribir(
+                                        fila,
+                                        65,
+                                        TerminalANSI.CYAN +
+                                                        "│" +
+                                                        TerminalANSI.RESET);
                 }
                 escribir(
-                                13,
+                                12,
                                 44,
                                 TerminalANSI.CYAN +
                                                 "└" + "─".repeat(20) + "┘" +
                                                 TerminalANSI.RESET);
+                /*
+                 * Cuadro de texto para la contraseña.
+                 */
+                escribir(
+                                14,
+                                44,
+                                TerminalANSI.CYAN +
+                                                "┌" + "─".repeat(20) + "┐" +
+                                                TerminalANSI.RESET);
+                for (int fila = 15; fila < 16; fila++) {
+                        escribir(
+                                        fila,
+                                        44,
+                                        TerminalANSI.CYAN +
+                                                        "│" +
+                                                        TerminalANSI.RESET);
 
+                        escribir(
+                                        fila,
+                                        65,
+                                        TerminalANSI.CYAN +
+                                                        "│" +
+                                                        TerminalANSI.RESET);
+                }
+                escribir(
+                                16,
+                                44,
+                                TerminalANSI.CYAN +
+                                                "└" + "─".repeat(20) + "┘" +
+                                                TerminalANSI.RESET);
                 dibujarMarco();
 
-                TerminalANSI.goTo(10, 45);
-                pantallaLectura.leerTexto("");
+                pantallaLectura.leerTexto(11, 45);
+                pantallaLectura.leerPassword(15, 45);
+
+                System.out.print(TerminalANSI.goTo(26, 1));
+                System.out.flush();
 
         }
 
