@@ -10,10 +10,11 @@ public interface ProveedoresDAO {
     
 
         void insertar (Proveedor proveedor);
-
-        Proveedor buscarPorId(int id);
-
+        Proveedor buscarProveedor(int id);
         List<Proveedor> listarTodas();
+        boolean eliminarProveedor(int id);
+        
+
     
 
 }
