@@ -9,7 +9,7 @@ public interface VentasDAO {
     void añadirVenta(Ventas venta);
     Ventas buscarPorIdVentas(String idVentas);
     List <Ventas> listarVentas();
-    boolean actualizarPagos(Pagos pago);
+    boolean actualizarVentas(Ventas ventas);
 
 
 }

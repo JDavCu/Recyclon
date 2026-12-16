@@ -8,34 +8,44 @@ import org.zabalburu.domain.Pagos;
 public class PagosDAOMemoria implements PagosDAO {
     private final List<Pagos> pagos= new ArrayList<>();
 
-    public void insetarPago(Pagos pago){
-        pagos.add(pago);
-    }
+    
+    
 
-    public 
+   
 
     @Override
     public void añadirPago(Pagos pago) {
-        
-        throw new UnsupportedOperationException("Unimplemented method 'añadirPago'");
+        pagos.add(pago);
     }
 
     @Override
     public Pagos buscarPorIdPagos(String idPagos) {
+        for(Pagos pago : pagos ){
+            if(pago.getIdPagos().equals(idPagos)){
+                return pago;
+            }
+
+            
+        }
+       return null;
        
-        throw new UnsupportedOperationException("Unimplemented method 'buscarPorIdPagos'");
     }
 
     @Override
     public List<Pagos> listarPagos() {
-       
-        throw new UnsupportedOperationException("Unimplemented method 'listarPagos'");
+       return new ArrayList<>(this.pagos);
     }
 
     @Override
     public boolean actualizarPagos(Pagos pago) {
+        for(int i =0; i< pagos.size();i++){
+            if(this.pagos.get(i).getIdPagos().equals(pago.getIdPagos())){
+                pagos.set(i, pago);
+                return true;
+            }
+        }
         
-        throw new UnsupportedOperationException("Unimplemented method 'actualizarPagos'");
+       return false;
     }
     
 

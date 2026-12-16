@@ -4,17 +4,25 @@ import java.util.List;
 
 import java.util.ArrayList;
 
+import org.zabalburu.domain.Pagos;
 import org.zabalburu.domain.Proveedor;
 
 public class ProveedoresDAOMemoria implements ProveedoresDAO{
     private final List<Proveedor> proveedores = new ArrayList<>();
 
-    // Insertar un proveedor
-    public void insertarProveedor(Proveedor proveedor) {
+  
+ 
+
+
+   
+   
+
+    @Override
+    public void insertar(Proveedor proveedor) {
         Proveedor.add(proveedor);
     }
-
-    // Buscar un proveedor por su identificador
+    
+    @Override
     public Proveedor buscarProveedor(int cdIdentificador) {
         for (Proveedor proveedor : proveedores) {
             if (proveedor.getCdIdentificador() == cdIdentificador) {
@@ -24,7 +32,13 @@ public class ProveedoresDAOMemoria implements ProveedoresDAO{
         return null;
     }
 
-    // Eliminar un proveedor
+    @Override
+    public List<Proveedor> listarTodas(){
+        return new ArrayList<>();
+
+    }
+
+    @Override
     public boolean eliminarProveedor(int cdIdentificador) {
         Proveedor proveedor = buscarProveedor(cdIdentificador);
 
@@ -36,22 +50,6 @@ public class ProveedoresDAOMemoria implements ProveedoresDAO{
         return false;
     }
 
-    @Override
-    public void insertar(Proveedor proveedor) {
-       
-        throw new UnsupportedOperationException("Unimplemented method 'insertar'");
-    }
 
-    @Override
-    public Proveedor buscarPorId(int id) {
-        
-        throw new UnsupportedOperationException("Unimplemented method 'buscarPorId'");
-    }
-
-    @Override
-    public List<Proveedor> listarTodas() {
-        
-        throw new UnsupportedOperationException("Unimplemented method 'listarTodas'");
-    }
 
 }
