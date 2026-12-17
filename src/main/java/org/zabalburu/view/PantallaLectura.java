@@ -19,7 +19,6 @@ public class PantallaLectura {
     public String leerTexto(int a, int b) {
         String texto;
         do {
-
             System.out.print(TerminalANSI.goTo(a, b));
             System.out.flush();
             texto = scanner.nextLine().trim();

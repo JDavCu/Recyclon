@@ -100,7 +100,13 @@ public class PantallaVerificacion {
         escribir(11, 67, "Apartado : 4");
         escribir(15, 67, "Apartado : 5");
         escribir(19, 67, "Apartado : 6");
-
+        
+        marcoApartados(10, 14);
+        marcoApartados(14, 14);
+        marcoApartados(18, 14);
+        marcoApartados(10, 66);
+        marcoApartados(14, 66);
+        marcoApartados(18, 66);
         escribir(3, 3, TerminalANSI.CYAN + "┌" + "─".repeat(96) + "┐" + TerminalANSI.RESET);
         for (int fila = 4; fila < 26; fila++) {
             escribir(fila, 3, TerminalANSI.CYAN + "│" + TerminalANSI.RESET);
@@ -111,5 +117,13 @@ public class PantallaVerificacion {
         
        
 
+    }
+
+    private void marcoApartados(int a, int b){
+        escribir(a, b, TerminalANSI.CYAN + "┌" + "─".repeat(13) + "┐" + TerminalANSI.RESET);for (int fila = a + 1 ; fila < a + 2 ; fila++) {
+            escribir(fila, b, TerminalANSI.CYAN + "│" + TerminalANSI.RESET);
+            escribir(fila, b + 14, TerminalANSI.CYAN + "│" + TerminalANSI.RESET);
+        }
+        escribir(a + 2, b, TerminalANSI.CYAN + "└" + "─".repeat(13) + "┘" + TerminalANSI.RESET);
     }
 }

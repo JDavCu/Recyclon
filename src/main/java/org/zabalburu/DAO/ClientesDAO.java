@@ -9,4 +9,6 @@ public interface ClientesDAO {
     List<Clientes> listarClientes();
     boolean actualizarCliente(Clientes cliente);
     boolean eliminarCliente(String idcliente);
+    Clientes buscarPorDni_Nie (String dni_Nie);
+
 }

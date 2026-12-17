@@ -14,14 +14,15 @@ public class ClientesDAOMemoria implements ClientesDAO {
     }
 
     @Override
-    public List<Clientes> listarClientes(){
+    public List<Clientes> listarClientes() {
         return new ArrayList<>(this.clientes);
 
     }
+
     @Override
-    public boolean actualizarCliente(Clientes cliente){
-        for (int i = 0; i < clientes.size(); i++){
-            if (clientes.get(i).getDni_Nie().equals(cliente.getDni_Nie())){
+    public boolean actualizarCliente(Clientes cliente) {
+        for (int i = 0; i < clientes.size(); i++) {
+            if (clientes.get(i).getDni_Nie().equals(cliente.getDni_Nie())) {
                 clientes.set(i, cliente);
                 return true;
             }
@@ -29,17 +30,25 @@ public class ClientesDAOMemoria implements ClientesDAO {
         return false;
     }
 
-    
     @Override
-    public boolean eliminarCliente(String idcliente){
-        for (int i = 0; i < clientes.size(); i++){
-            if (clientes.get(i).getDni_Nie().equals(idcliente)){
+    public boolean eliminarCliente(String idcliente) {
+        for (int i = 0; i < clientes.size(); i++) {
+            if (clientes.get(i).getDni_Nie().equals(idcliente)) {
                 clientes.remove(i);
                 return true;
             }
         }
         return false;
     }
-    
 
+    @Override
+    public Clientes buscarPorDni_Nie(String dni_Nie) {
+
+        for (Clientes clientes : this.clientes) {
+            if (clientes.getDni_Nie() == dni_Nie) {
+                return clientes;
+            }
+        }
+        return null;
+    }
 }
