@@ -1,20 +1,18 @@
 package org.zabalburu.domain;
-import org.zabalburu.domain.Clientes;
 
 
 
 public class Banco {
-
-    private int IDBanco;
+    // rosa campo
+    private int IDBanco; //Aqui está vacio
     private String nombre;
     private String telefono;
-    private String direccion;
-
-    public Banco (int IDBanco, String nombre, String telefono, String direccion) {
-        this.IDBanco = IDBanco;
+    
+    // rosa constructor, da un valor a los campos del objeto (Banco) ->
+    public Banco (int IDBanco, String nombre, String telefono) {
+        this.IDBanco = IDBanco; // rosa Esto define q el ID tenga un valor int, toma valor
         this.nombre = nombre;
         this.telefono = telefono;
-        this.direccion = direccion;
     }
 
     public int getIDBanco() {
@@ -28,10 +26,7 @@ public class Banco {
     public String getTelefono() {
         return telefono;
     }
-
-    public String getDireccion() {
-        return direccion;
-    }
+    
 
     public void setIDBanco(int IDBanco) {
         this.IDBanco = IDBanco;
@@ -45,17 +40,12 @@ public class Banco {
         this.telefono = telefono;
     }
 
-    public void setDireccion(String direccion) {
-        this.direccion = direccion;
-    }
-
    
     @Override
-    public String toString() {
+    public String toString() {//el toString es para que no me enseñe la dirección del objeto, sino para que me enseñe lo que yo le ande solicitando.
         return  "Información sobre su banco" +
                 "ID de su banco: " + IDBanco +
                 "Nombre: " + nombre +
-                "Telefono: " + telefono +
-                "Direccion: " + direccion;
+                "Telefono: " + telefono;
     }
 }

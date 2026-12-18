@@ -1,17 +1,14 @@
 package org.zabalburu.Controlador;
 
-import java.time.LocalDate;
-import java.util.ArrayList;
 import java.util.List;
-import java.util.Scanner;
 
+import org.zabalburu.DAO.BancoDAO;
 import org.zabalburu.DAO.ClientesDAO;
+import org.zabalburu.DAO.CuentasTrabajadoresDAO;
 import org.zabalburu.DAO.MuebleDAO;
 import org.zabalburu.DAO.ProveedoresDAO;
-import org.zabalburu.DAO.CuentasTrabajadoresDAO;
+import org.zabalburu.domain.Banco;
 import org.zabalburu.domain.Clientes;
-import org.zabalburu.domain.CuentasTrabajadores;
-import org.zabalburu.domain.Mueble;
 import org.zabalburu.domain.CuentasTrabajadores;
 
 public class Controlador {
@@ -19,14 +16,49 @@ public class Controlador {
     private final ClientesDAO clienteDAO;
     private final MuebleDAO muebleDAO;
     private final ProveedoresDAO proveedorDAO;
+    private final BancoDAO bancoDAO;
     
     public Controlador(CuentasTrabajadoresDAO cuentasTrabajadoresDAO, ClientesDAO clienteDAO, MuebleDAO muebleDAO,
-            ProveedoresDAO proveedorDAO) {
+            ProveedoresDAO proveedorDAO, BancoDAO bancoDAO) {
         this.cuentasTrabajadoresDAO = cuentasTrabajadoresDAO;
         this.clienteDAO = clienteDAO;
         this.muebleDAO = muebleDAO;
         this.proveedorDAO = proveedorDAO;
+        this.bancoDAO = bancoDAO; //Declararlo dps de colocar el import y del campo.
     }
+
+    /*
+    * Bancos.
+    */
+    public List<Banco> obtenerBancos() {
+        return bancoDAO.obtenerBancos();
+    }
+
+    // Colocamos return false primero si hubieramos colocado != en lo del IDBanco y lo del eliminar banco iria fuera, con el for.
+    public boolean eliminarBanco(int IDBanco){
+        for(Banco objetobanco : bancoDAO.obtenerBancos()){
+            if(objetobanco.getIDBanco() == IDBanco){
+                bancoDAO.eliminarBanco(objetobanco);
+                return true;
+            }
+        } return false;
+    }
+    //int IDBanco, String nombre, String telefono, 
+    public boolean guardarBanco(int IDBanco, String nombre, String telefono){
+        for(Banco objetobanco : bancoDAO.obtenerBancos()){
+            if(objetobanco.getIDBanco() == IDBanco){
+                return false;
+            }
+            if(nombre == null || telefono == null){
+                return false;
+            }
+        }   Banco nuevo = new Banco(IDBanco, nombre, telefono); //Para que me guarde un banco, tiene que crear uno primero.
+            bancoDAO.guardarBanco(nuevo);
+            return true;
+        
+    }
+    
+
     
     /*
     * Clientes.

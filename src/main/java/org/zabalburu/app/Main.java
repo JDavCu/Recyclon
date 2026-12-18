@@ -2,6 +2,8 @@ package org.zabalburu.app;
 import java.util.Scanner;
 
 import org.zabalburu.Controlador.Controlador;
+import org.zabalburu.DAO.BancoDAO;
+import org.zabalburu.DAO.BancoDAOMemoria;
 import org.zabalburu.DAO.ClientesDAO;
 import org.zabalburu.DAO.ClientesDAOMemoria;
 import org.zabalburu.DAO.CuentasTrabajadoresDAO;
@@ -23,8 +25,9 @@ public class Main {
         ClientesDAO clientesDAO = new ClientesDAOMemoria();
         MuebleDAO muebleDAO = new MuebleDAOMemoria();
         ProveedoresDAO proveedoresDAO = new ProveedoresDAOMemoria();
+        BancoDAO bancoDAO = new BancoDAOMemoria();
 
-        Controlador ct = new Controlador(cuentasTrabajadoresDAO, clientesDAO, muebleDAO, proveedoresDAO);
+        Controlador ct = new Controlador(cuentasTrabajadoresDAO, clientesDAO, muebleDAO, proveedoresDAO, bancoDAO);
 
         PantallaLectura pl = new PantallaLectura(new Scanner(System.in));
 
@@ -36,7 +39,7 @@ public class Main {
         datosDeEjemplo(ct);
         pt.inicioTrabajador(pv);
     }
-        private static void datosDeEjemplo(Controlador controlador){
+        private static void datosDeEjemplo(Controlador controlador){ //es un método
             controlador.registrarCuenta("Unax", "1234");
             controlador.registrarCuenta("Flavio", "juanito alcachofa");
         }

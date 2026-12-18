@@ -1,12 +1,14 @@
 package org.zabalburu.DAO;
 
 import java.util.ArrayList;
+import java.util.List;
+
 import org.zabalburu.domain.Banco;
 
 
 public class BancoDAOMemoria implements BancoDAO {
     
-    private ArrayList <Banco> bancos = new ArrayList <>(); 
+    private final List <Banco> bancos = new ArrayList <>(); 
     
     @Override
     public void guardarBanco (Banco banco){
@@ -14,7 +16,7 @@ public class BancoDAOMemoria implements BancoDAO {
     }
 
     @Override
-    public ArrayList <Banco> obtenerBancos(){
+    public List<Banco> obtenerBancos(){
         return bancos;
     }
     
