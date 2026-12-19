@@ -1,5 +1,7 @@
 package org.zabalburu.view;
 
+import java.time.temporal.Temporal;
+
 import org.zabalburu.ichueca.terminalUtils.utils.TerminalANSI;
 import org.zabalburu.ichueca.terminalUtils.utils.VisorImagenes;
 
@@ -118,17 +120,29 @@ public class PantallaInicio {
                                 TerminalANSI.CYAN + "╰" + "─".repeat(36) + "╯"
                                                 + TerminalANSI.RESET);
 
-                System.out.println(TerminalANSI.goTo(9, 10));
+                System.out.println(TerminalANSI.goTo(6, 10));
 
                 System.out.flush();
-                visor.establecerTamaño(30, 15);
+                visor.establecerTamaño(45, 25);
                 visor.mostrar("imagenespro/cliente.png");
+
+                escribir(
+                        28, 
+                        5, 
+                        TerminalANSI.rgbText(156, 156, 156) + "Recyclon · Panel de trabajo" 
+                        + TerminalANSI.RESET);
+
+                escribir(
+                        28,
+                        75,
+                        TerminalANSI.rgbText(156, 156, 156) + "ENTER para Confirmar" 
+                        + TerminalANSI.RESET );
 
 
                 dibujarMarco();
 
-                usuario = pantallaLectura.leerTexto(11, 45);
-                contrasena = pantallaLectura.leerTexto(15, 45);
+                usuario = pantallaLectura.leerTexto(13, 49);
+                contrasena = pantallaLectura.leerTexto(17, 49);
 
                 System.out.println(
                                 TerminalANSI.RESET +
