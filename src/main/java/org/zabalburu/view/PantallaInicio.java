@@ -1,33 +1,29 @@
 package org.zabalburu.view;
 
-import java.util.List;
-import java.util.Scanner;
-
-import org.zabalburu.Controlador.Controlador;
-import org.zabalburu.domain.CuentasTrabajadores;
 import org.zabalburu.ichueca.terminalUtils.utils.TerminalANSI;
 import org.zabalburu.ichueca.terminalUtils.utils.VisorImagenes;
-import org.zabalburu.view.PantallaLectura;
 
 
 public class PantallaInicio {
 
-        private final Controlador controlador;
+        
+        
         private final VisorImagenes visor;
-        private final Scanner scanner;
+      
         private final PantallaLectura pantallaLectura;
         private String usuario;
         private String contrasena;
         private final PantallaCarga pantallaCarga;
 
-        public PantallaInicio(Scanner scanner, PantallaLectura pantallaLectura, Controlador controlador, PantallaCarga pantallaCarga) {
-
+        public PantallaInicio(PantallaLectura pantallaLectura,
+                        PantallaCarga pantallaCarga) {
+                
                 this.pantallaCarga = pantallaCarga;
-                this.controlador = controlador;
                 this.visor = new VisorImagenes();
-                visor.establecerTamaño(18, 8);
                 visor.alinearIzquierda();
-                this.scanner = scanner;
+                visor.establecerTamaño(18, 8);
+
+                
                 this.pantallaLectura = pantallaLectura;
         }
 
@@ -38,82 +34,97 @@ public class PantallaInicio {
                                                 TerminalANSI.CLEAR_SCREEN +
                                                 TerminalANSI.GO_HOME);
                 escribir(
+                                5,
+                                37,
+                                TerminalANSI.BOLD + TerminalANSI.CYAN + "◆  R E C Y C L O N  ◆" + TerminalANSI.RESET);
+
+                escribir(
                                 6,
-                                50,
-                                TerminalANSI.BOLD + TerminalANSI.CYAN + "Nuevo Cliente" + TerminalANSI.RESET);
+                                28,
+                                TerminalANSI.rgbText(156, 156, 156) + " Compra y venta de mobiliario de oficina"
+                                                + TerminalANSI.RESET);
+
+                escribir(
+                                7,
+                                29,
+                                TerminalANSI.CYAN + "─────────────────  ◆  ───────────────── " + TerminalANSI.RESET);
 
                 escribir(
                                 9,
-                                45,
-                                TerminalANSI.BOLD + TerminalANSI.CYAN + "Usuario" + TerminalANSI.RESET);
+                                47,
+                                TerminalANSI.WHITE + "Acceso de trabajadores" + TerminalANSI.RESET);
 
                 escribir(
-                                13,
-                                45,
-                                TerminalANSI.BOLD + TerminalANSI.CYAN + "Contraseña" + TerminalANSI.RESET);
+                                10,
+                                47,
+                                TerminalANSI.rgbText(156, 156, 156) + "Introduce tus credenciales"
+                                                + TerminalANSI.RESET);
 
-                escribir(5, 15, "");
+                /*
+                 * Cuadro de para el Usuario
+                 */
+
+                escribir(
+                                12,
+                                48,
+                                TerminalANSI.CYAN + "╭" + "─" + TerminalANSI.WHITE + TerminalANSI.BOLD + " Usuario "
+                                                + TerminalANSI.CYAN + "─".repeat(26) + "╮"
+                                                + TerminalANSI.RESET);
+                for (int fila = 13; fila < 14; fila++) {
+                        escribir(
+                                        fila,
+                                        48,
+                                        TerminalANSI.CYAN + "│"
+                                                        + TerminalANSI.RESET);
+
+                        escribir(
+                                        fila,
+                                        85,
+                                        TerminalANSI.CYAN + "│"
+                                                        + TerminalANSI.RESET);
+                }
+                escribir(
+                                14,
+                                48,
+                                TerminalANSI.CYAN + "╰" + "─".repeat(36) + "╯"
+                                                + TerminalANSI.RESET);
+
+                /*
+                 * Cuadro de Contraseña.
+                 */
+
+                escribir(
+                                16,
+                                48,
+                                TerminalANSI.CYAN + "╭" + "─" + TerminalANSI.WHITE + TerminalANSI.BOLD + " Contraseña "
+                                                + TerminalANSI.CYAN + "─".repeat(23) + "╮"
+                                                + TerminalANSI.RESET);
+                for (int fila = 17; fila < 18; fila++) {
+                        escribir(
+                                        fila,
+                                        48,
+                                        TerminalANSI.CYAN + "│"
+                                                        + TerminalANSI.RESET);
+
+                        escribir(
+                                        fila,
+                                        85,
+                                        TerminalANSI.CYAN + "│"
+                                                        + TerminalANSI.RESET);
+                }
+                escribir(
+                                18,
+                                48,
+                                TerminalANSI.CYAN + "╰" + "─".repeat(36) + "╯"
+                                                + TerminalANSI.RESET);
+
+                System.out.println(TerminalANSI.goTo(9, 10));
+
                 System.out.flush();
                 visor.establecerTamaño(30, 15);
                 visor.mostrar("imagenespro/cliente.png");
 
-                escribir(
-                                10,
-                                44,
-                                TerminalANSI.CYAN +
-                                                "┌" + "─".repeat(20) + "┐" +
-                                                TerminalANSI.RESET);
-                for (int fila = 11; fila < 12; fila++) {
-                        escribir(
-                                        fila,
-                                        44,
-                                        TerminalANSI.CYAN +
-                                                        "│" +
-                                                        TerminalANSI.RESET);
 
-                        escribir(
-                                        fila,
-                                        65,
-                                        TerminalANSI.CYAN +
-                                                        "│" +
-                                                        TerminalANSI.RESET);
-                }
-                escribir(
-                                12,
-                                44,
-                                TerminalANSI.CYAN +
-                                                "└" + "─".repeat(20) + "┘" +
-                                                TerminalANSI.RESET);
-                /*
-                 * Cuadro de texto para la contraseña.
-                 */
-                escribir(
-                                14,
-                                44,
-                                TerminalANSI.CYAN +
-                                                "┌" + "─".repeat(20) + "┐" +
-                                                TerminalANSI.RESET);
-                for (int fila = 15; fila < 16; fila++) {
-                        escribir(
-                                        fila,
-                                        44,
-                                        TerminalANSI.CYAN +
-                                                        "│" +
-                                                        TerminalANSI.RESET);
-
-                        escribir(
-                                        fila,
-                                        65,
-                                        TerminalANSI.CYAN +
-                                                        "│" +
-                                                        TerminalANSI.RESET);
-                }
-                escribir(
-                                16,
-                                44,
-                                TerminalANSI.CYAN +
-                                                "└" + "─".repeat(20) + "┘" +
-                                                TerminalANSI.RESET);
                 dibujarMarco();
 
                 usuario = pantallaLectura.leerTexto(11, 45);
@@ -126,15 +137,11 @@ public class PantallaInicio {
 
                 pantallaCarga.mostrarCarga("Verificando Usuario y Contraseña", 2);
                 pantallaVerificacion.verificacionUsuario(usuario, contrasena);
-                
 
                 System.out.print(TerminalANSI.goTo(27, 1));
                 System.out.flush();
 
-
         }
-
-        
 
         private void escribir(int fila, int columna, String texto) {
                 System.out.println(
@@ -146,30 +153,45 @@ public class PantallaInicio {
                                 3,
                                 3,
                                 TerminalANSI.CYAN +
-                                                "┌" + "─".repeat(86) + "┐" +
+                                                "╔" + "═".repeat(92) + "╗" +
                                                 TerminalANSI.RESET);
-                for (int fila = 4; fila < 24; fila++) {
+                for (int fila = 4; fila < 30; fila++) {
                         escribir(
                                         fila,
                                         3,
                                         TerminalANSI.CYAN +
-                                                        "│" +
+                                                        "║" +
                                                         TerminalANSI.RESET);
+                }
+                escribir(4, 96, TerminalANSI.CYAN +
+                                "║      " +
+                                TerminalANSI.RESET);
+                escribir(5, 97, TerminalANSI.CYAN +
+                                "║      " +
+                                TerminalANSI.RESET);
+                escribir(6, 96, TerminalANSI.CYAN +
+                                "║      " +
+                                TerminalANSI.RESET);
+                escribir(7, 97, TerminalANSI.CYAN +
+                                "║      " +
+                                TerminalANSI.RESET);
+
+                for (int fila = 8; fila < 30; fila++) {
                         escribir(
                                         fila,
-                                        90,
+                                        96,
                                         TerminalANSI.CYAN +
-                                                        "│" +
+                                                        "║      " +
                                                         TerminalANSI.RESET);
                 }
                 escribir(
-                                24,
+                                30,
                                 3,
                                 TerminalANSI.CYAN +
-                                                "└" + "─".repeat(86) + "┘" +
+                                                "╚" + "═".repeat(92) + "╝" +
                                                 TerminalANSI.RESET);
-        }
 
-        
+                escribir(26, 3, TerminalANSI.CYAN + "╟" + "─".repeat(92) + "╢" + TerminalANSI.RESET);
+        }
 
 }
