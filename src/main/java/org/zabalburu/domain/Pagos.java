@@ -8,22 +8,26 @@ public class Pagos {
     private LocalDate fechaPago;
     private double cantidadP;
     private Proveedor proveedor;
+    private final Banco banco;
    
   
 
-    public Pagos(String idPagos, String tipoP, LocalDate fechaPago, double cantidadP, Proveedor proveedor) {
+    public Pagos(String idPagos, String tipoP, LocalDate fechaPago, double cantidadP, Proveedor proveedor, Banco banco) {
         this.idPagos = idPagos;
         this.tipoP = tipoP;
         this.fechaPago = fechaPago;
         this.cantidadP = cantidadP;
         this.proveedor = proveedor;
+        this.banco = banco;
     }
 
     public String getIdPagos() {
         return idPagos;
     }
 
-    
+    public Banco getBanco() {
+        return banco;
+    }
 
     public Proveedor getProveedor() {
         return proveedor;
