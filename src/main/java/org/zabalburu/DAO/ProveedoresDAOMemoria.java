@@ -10,13 +10,6 @@ import org.zabalburu.domain.Proveedor;
 public class ProveedoresDAOMemoria implements ProveedoresDAO{
     private final List<Proveedor> proveedores = new ArrayList<>();
 
-  
- 
-
-
-   
-   
-
     @Override
     public void insertar(Proveedor proveedor) {
         Proveedor.add(proveedor);
@@ -40,14 +33,13 @@ public class ProveedoresDAOMemoria implements ProveedoresDAO{
 
     @Override
     public boolean eliminarProveedor(int cdIdentificador) {
-        Proveedor proveedor = buscarProveedor(cdIdentificador);
-
-        if (proveedor != null) {
-            Proveedor.remove(proveedor);
-            return true;
+        for(Proveedor proveedor : proveedores){
+            if (proveedor != null) {
+                Proveedor.remove(proveedor);
+                return true;
+            }
         }
-
-        return false;
+            return false;
     }
 
 

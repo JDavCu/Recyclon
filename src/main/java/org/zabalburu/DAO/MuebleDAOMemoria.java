@@ -51,12 +51,14 @@ public class MuebleDAOMemoria implements MuebleDAO {
     }
 
     @Override
-    public double precioMueble(double precioMueble) {
-        return precioMueble;
+    public double precioMueble(String idMueble) {
+        Mueble mueble = buscarPorIDmueble(idMueble);
+        return mueble.getPrecioAdquisicion();
     }
 
     @Override
-    public double precioConIva(double precioMueble, double iva) {
+    public double precioConIva(String idMueble, double iva) {
+        double precioMueble = precioMueble(idMueble);
         return precioMueble * (1 + iva);
     }
 

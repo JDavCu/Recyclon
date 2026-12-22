@@ -43,7 +43,6 @@ public class ClientesDAOMemoria implements ClientesDAO {
 
     @Override
     public Clientes buscarPorDni_Nie(String dni_Nie) {
-
         for (Clientes clientes : this.clientes) {
             if (clientes.getDni_Nie() == dni_Nie) {
                 return clientes;
