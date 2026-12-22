@@ -3,8 +3,6 @@ package org.zabalburu.DAO;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.zabalburu.domain.Clientes;
-import org.zabalburu.domain.Pagos;
 import org.zabalburu.domain.Ventas;
 
 public class VentasDAOMemoria implements VentasDAO {

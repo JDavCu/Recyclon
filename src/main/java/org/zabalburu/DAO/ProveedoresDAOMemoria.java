@@ -4,7 +4,6 @@ import java.util.List;
 
 import java.util.ArrayList;
 
-import org.zabalburu.domain.Pagos;
 import org.zabalburu.domain.Proveedor;
 
 public class ProveedoresDAOMemoria implements ProveedoresDAO{

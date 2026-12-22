@@ -41,8 +41,11 @@ public class PantallaVerificacion {
         escribir(
                 5,
                 15,
-                TerminalANSI.BOLD + TerminalANSI.CYAN + "Usuario o Contraseña incorrecta"
-                        + TerminalANSI.RESET);
+                TerminalANSI.BOLD + TerminalANSI.CYAN + """
+                                                        Usuario o contraseña incorrecta.
+                                                                ㅤㅤㅤㅤㅤㅤㅤInténtelo denuevo.
+                                                        """// NO CAMBIEN NADA DE ACÁ QUE SINO LUEGO NO SALE BIEN EN PANTALLA.
+                        + TerminalANSI.RESET); 
 
         escribir(
                 3,
@@ -92,14 +95,14 @@ public class PantallaVerificacion {
 
         escribir(5, 43, "R E C Y C L O N");
 
-        escribir(7, 32, "Compra y Venta de Moviliaria de Oficina");
+        escribir(7, 32, "Compra y venta de mobiliaria de oficina");
 
-        escribir(11, 15, "Apartado : 1");
-        escribir(15, 15, "Apartado : 2");
-        escribir(19, 15, "Apartado : 3");
-        escribir(11, 67, "Apartado : 4");
-        escribir(15, 67, "Apartado : 5");
-        escribir(19, 67, "Apartado : 6");
+        escribir(11, 15, "Apartado: 1");
+        escribir(15, 15, "Apartado: 2");
+        escribir(19, 15, "Apartado: 3");
+        escribir(11, 67, "Apartado: 4");
+        escribir(15, 67, "Apartado: 5");
+        escribir(19, 67, "Apartado: 6");
         
         marcoApartados(10, 14);
         marcoApartados(14, 14);

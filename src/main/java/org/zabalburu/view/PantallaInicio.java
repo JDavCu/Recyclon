@@ -1,7 +1,5 @@
 package org.zabalburu.view;
 
-import java.time.temporal.Temporal;
-
 import org.zabalburu.ichueca.terminalUtils.utils.TerminalANSI;
 import org.zabalburu.ichueca.terminalUtils.utils.VisorImagenes;
 
@@ -43,7 +41,7 @@ public class PantallaInicio {
                 escribir(
                                 6,
                                 28,
-                                TerminalANSI.rgbText(156, 156, 156) + " Compra y venta de mobiliario de oficina"
+                                TerminalANSI.rgbText(156, 156, 156) + " Compra y venta de mobiliario de oficina."
                                                 + TerminalANSI.RESET);
 
                 escribir(
@@ -149,7 +147,7 @@ public class PantallaInicio {
                                                 TerminalANSI.CLEAR_SCREEN +
                                                 TerminalANSI.GO_HOME);
 
-                pantallaCarga.mostrarCarga("Verificando Usuario y Contraseña", 2);
+                pantallaCarga.mostrarCarga("Verificando usuario y contraseña", 2);
                 pantallaVerificacion.verificacionUsuario(usuario, contrasena);
 
                 System.out.print(TerminalANSI.goTo(27, 1));
