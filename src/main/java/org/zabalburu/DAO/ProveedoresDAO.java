@@ -1,7 +1,6 @@
 package org.zabalburu.DAO;
 
 
-import java.util.ArrayList;
 import java.util.List;
 
 import org.zabalburu.domain.Proveedor;
